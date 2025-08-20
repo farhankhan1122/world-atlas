@@ -3,11 +3,19 @@
     "activeCommit": 0,
     "commits": [
         {
-            "activePatchIndex": 0,
+            "activePatchIndex": 2,
             "patches": [
                 {
                     "date": 1755543157801,
                     "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1755663176366,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,16 +1,21 @@\n <!doctype html>\n <html lang=\"en\">\n-  <head>\n-    <meta charset=\"UTF-8\" />\n-    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n-    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n-    <title>Vite + React</title>\n-    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n-<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n-<link href=\"https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap\" rel=\"stylesheet\">\n-  </head>\n-  <body>\n-    <div id=\"root\"></div>\n-    <script type=\"module\" src=\"/src/main.jsx\"></script>\n-  </body>\n-</html>\n+\n+<head>\n+  <meta charset=\"UTF-8\" />\n+  <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n+  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n+  <title>World A</title>\n+  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n+  <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n+  <link\n+    href=\"https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap\"\n+    rel=\"stylesheet\">\n+</head>\n+\n+<body>\n+  <div id=\"root\"></div>\n+  <script type=\"module\" src=\"/src/main.jsx\"></script>\n+</body>\n+\n+</html>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755663407728,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,11 +2,11 @@\n <html lang=\"en\">\n \n <head>\n   <meta charset=\"UTF-8\" />\n-  <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n+  <link rel=\"icon\" type=\"image/svg+xml\" href=\"/globe.png\" />\n   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n-  <title>World A</title>\n+  <title>World Atlas</title>\n   <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n   <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n   <link\n     href=\"https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap\"\n"
                 }
             ],
             "date": 1755543157801,
