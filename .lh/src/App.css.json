@@ -1,0 +1,782 @@
+{
+    "sourceFile": "src/App.css",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 191,
+            "patches": [
+                {
+                    "date": 1755538826465,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1755539363246,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,2 @@\n+* \n+{}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539370364,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,2 +1,4 @@\n-* \n-{}\n\\ No newline at end of file\n+* {\n+  padding: 0;\n+  margin: 0;\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539377809,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,5 @@\n * {\n   padding: 0;\n   margin: 0;\n+  bs\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539384036,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n * {\n   padding: 0;\n   margin: 0;\n-  bs\n-}\n\\ No newline at end of file\n+  box-sizing: border-box;\n+}\n"
+                },
+                {
+                    "date": 1755539391025,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,4 +2,6 @@\n   padding: 0;\n   margin: 0;\n   box-sizing: border-box;\n }\n+\n+:root\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539397550,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,5 +3,7 @@\n   margin: 0;\n   box-sizing: border-box;\n }\n \n-:root\n\\ No newline at end of file\n+:root {\n+  --bg-color\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539404524,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,6 +4,6 @@\n   box-sizing: border-box;\n }\n \n :root {\n-  --bg-color\n+  --bg-color: #202020\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539411207,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,6 +4,6 @@\n   box-sizing: border-box;\n }\n \n :root {\n-  --bg-color: #202020\n+  --bg-color: #202020;\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539421686,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,5 +5,7 @@\n }\n \n :root {\n   --bg-color: #202020;\n-}\n\\ No newline at end of file\n+}\n+\n+html\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539428039,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,5 +7,7 @@\n :root {\n   --bg-color: #202020;\n }\n \n-html\n\\ No newline at end of file\n+html {\n+  fs\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539434002,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,6 +8,6 @@\n   --bg-color: #202020;\n }\n \n html {\n-  fs\n+  font-size: 62.5%;\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539457889,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,5 +9,6 @@\n }\n \n html {\n   font-size: 62.5%;\n+  font\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539464036,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,6 +9,6 @@\n }\n \n html {\n   font-size: 62.5%;\n-  font\n+  font-family: 'urbanist';\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539476083,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,5 +10,8 @@\n \n html {\n   font-size: 62.5%;\n   font-family: 'urbanist';\n+}\n+body {\n+  \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539481932,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,6 +12,6 @@\n   font-size: 62.5%;\n   font-family: 'urbanist';\n }\n body {\n-  \n+  back\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539489187,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,6 +12,6 @@\n   font-size: 62.5%;\n   font-family: 'urbanist';\n }\n body {\n-  back\n+  background-color: #000;\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539495249,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -13,5 +13,7 @@\n   font-family: 'urbanist';\n }\n body {\n   background-color: #000;\n-}\n\\ No newline at end of file\n+}\n+\n+h1,\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539501474,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -15,5 +15,7 @@\n body {\n   background-color: #000;\n }\n \n-h1,\n\\ No newline at end of file\n+h1,h2,h3,h4,h5 {\n+  \n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539508515,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,6 +16,7 @@\n   background-color: #000;\n }\n \n h1,h2,h3,h4,h5 {\n-  \n-}\n\\ No newline at end of file\n+  color: #fff;\n+}\n+\n"
+                },
+                {
+                    "date": 1755539515323,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -19,4 +19,5 @@\n h1,h2,h3,h4,h5 {\n   color: #fff;\n }\n \n+p,li,a,\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539521960,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -19,5 +19,7 @@\n h1,h2,h3,h4,h5 {\n   color: #fff;\n }\n \n-p,li,a,\n\\ No newline at end of file\n+p,li,a,button {\n+  \n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539527560,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -20,6 +20,6 @@\n   color: #fff;\n }\n \n p,li,a,button {\n-  \n+  font-size: 1.7rem;\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539532724,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -21,5 +21,6 @@\n }\n \n p,li,a,button {\n   font-size: 1.7rem;\n+  ls\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539537933,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -21,6 +21,6 @@\n }\n \n p,li,a,button {\n   font-size: 1.7rem;\n-  ls\n+  letter-spacing: ;\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539549536,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -21,6 +21,6 @@\n }\n \n p,li,a,button {\n   font-size: 1.7rem;\n-  letter-spacing: ;\n+  letter-spacing: 0.1rem;\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539555583,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -22,5 +22,7 @@\n \n p,li,a,button {\n   font-size: 1.7rem;\n   letter-spacing: 0.1rem;\n+  line-height: 1.6;\n+  \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539580361,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -23,6 +23,10 @@\n p,li,a,button {\n   font-size: 1.7rem;\n   letter-spacing: 0.1rem;\n   line-height: 1.6;\n-  \n+  color: #fff;\n+}\n+\n+li {\n+  lis\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539587414,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -27,6 +27,10 @@\n   color: #fff;\n }\n \n li {\n-  lis\n+  list-style: none;\n+}\n+\n+a {\n+  \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539595770,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -31,6 +31,8 @@\n   list-style: none;\n }\n \n a {\n+  color: #000;\n+\n   \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539602883,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -33,6 +33,8 @@\n \n a {\n   color: #000;\n \n-  \n+  &:hover {\n+    \n+  }\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539607919,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -34,7 +34,7 @@\n a {\n   color: #000;\n \n   &:hover {\n-    \n+    color: #;\n   }\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539614298,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -34,7 +34,7 @@\n a {\n   color: #000;\n \n   &:hover {\n-    color: #;\n+    color: #2e86;\n   }\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539632820,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -34,7 +34,11 @@\n a {\n   color: #000;\n \n   &:hover {\n-    color: #2e86;\n+    color: #2e86c1;\n   }\n+}\n+\n+button {\n+  \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539640015,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -39,6 +39,7 @@\n   }\n }\n \n button {\n+  display: flex;\n   \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539646331,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -40,6 +40,7 @@\n }\n \n button {\n   display: flex;\n+  gap: 1.2rem;\n   \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539651758,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -41,6 +41,6 @@\n \n button {\n   display: flex;\n   gap: 1.2rem;\n-  \n+  aic\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539658621,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -41,6 +41,7 @@\n \n button {\n   display: flex;\n   gap: 1.2rem;\n-  aic\n+  align-items: center;\n+  ff\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539663717,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -42,6 +42,6 @@\n button {\n   display: flex;\n   gap: 1.2rem;\n   align-items: center;\n-  ff\n+  f\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539669704,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -42,6 +42,7 @@\n button {\n   display: flex;\n   gap: 1.2rem;\n   align-items: center;\n-  f\n+  font-family: inherit;\n+  fw\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539676179,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -43,6 +43,7 @@\n   display: flex;\n   gap: 1.2rem;\n   align-items: center;\n   font-family: inherit;\n-  fw\n+  font-weight: 500;\n+  lh\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539681371,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -44,6 +44,7 @@\n   gap: 1.2rem;\n   align-items: center;\n   font-family: inherit;\n   font-weight: 500;\n-  lh\n+  line-height: 1.5;\n+  \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539689451,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -45,6 +45,6 @@\n   align-items: center;\n   font-family: inherit;\n   font-weight: 500;\n   line-height: 1.5;\n-  \n+  cursor: pointer;\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539700449,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -46,5 +46,6 @@\n   font-family: inherit;\n   font-weight: 500;\n   line-height: 1.5;\n   cursor: pointer;\n+  padding: 0.;\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539705811,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -46,6 +46,6 @@\n   font-family: inherit;\n   font-weight: 500;\n   line-height: 1.5;\n   cursor: pointer;\n-  padding: 0.;\n+  padding: 0.6rem,;\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539716198,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -46,6 +46,6 @@\n   font-family: inherit;\n   font-weight: 500;\n   line-height: 1.5;\n   cursor: pointer;\n-  padding: 0.6rem,;\n+  padding: 0.6rem 2.4rem;\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539731650,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -47,5 +47,5 @@\n   font-weight: 500;\n   line-height: 1.5;\n   cursor: pointer;\n   padding: 0.6rem 2.4rem;\n-}\n\\ No newline at end of file\n+}ta\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539741567,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -47,5 +47,7 @@\n   font-weight: 500;\n   line-height: 1.5;\n   cursor: pointer;\n   padding: 0.6rem 2.4rem;\n-}ta\n\\ No newline at end of file\n+}\n+\n+text-al\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539749676,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -47,7 +47,8 @@\n   font-weight: 500;\n   line-height: 1.5;\n   cursor: pointer;\n   padding: 0.6rem 2.4rem;\n+  text-align: center;\n+  \n }\n\\ No newline at end of file\n \n-text-al\n"
+                },
+                {
+                    "date": 1755539755042,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -48,6 +48,7 @@\n   line-height: 1.5;\n   cursor: pointer;\n   padding: 0.6rem 2.4rem;\n   text-align: center;\n-  \n+  outl\n }\n+\n"
+                },
+                {
+                    "date": 1755539760527,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -48,7 +48,7 @@\n   line-height: 1.5;\n   cursor: pointer;\n   padding: 0.6rem 2.4rem;\n   text-align: center;\n-  outl\n+  outline: n;\n }\n \n"
+                },
+                {
+                    "date": 1755539766240,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -48,7 +48,9 @@\n   line-height: 1.5;\n   cursor: pointer;\n   padding: 0.6rem 2.4rem;\n   text-align: center;\n-  outline: n;\n+  outline: none;\n+  bottom: none;\n+  \n }\n \n"
+                },
+                {
+                    "date": 1755539773676,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -50,7 +50,7 @@\n   padding: 0.6rem 2.4rem;\n   text-align: center;\n   outline: none;\n   bottom: none;\n-  \n+  ttu\n }\n \n"
+                },
+                {
+                    "date": 1755539780584,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -50,7 +50,8 @@\n   padding: 0.6rem 2.4rem;\n   text-align: center;\n   outline: none;\n   bottom: none;\n-  ttu\n+  text-transform: unset;\n+  t\n }\n \n"
+                },
+                {
+                    "date": 1755539803565,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -51,7 +51,7 @@\n   text-align: center;\n   outline: none;\n   bottom: none;\n   text-transform: unset;\n-  t\n+  tra\n }\n \n"
+                },
+                {
+                    "date": 1755539809853,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -51,7 +51,7 @@\n   text-align: center;\n   outline: none;\n   bottom: none;\n   text-transform: unset;\n-  tra\n+  transition: all 0.3s;\n }\n \n"
+                },
+                {
+                    "date": 1755539817984,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -51,7 +51,8 @@\n   text-align: center;\n   outline: none;\n   bottom: none;\n   text-transform: unset;\n-  transition: all 0.3s;\n+  transition: all 0.3s ease-in-out;\n+  bg\n }\n \n"
+                },
+                {
+                    "date": 1755539825563,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -52,7 +52,8 @@\n   outline: none;\n   bottom: none;\n   text-transform: unset;\n   transition: all 0.3s ease-in-out;\n-  bg\n+  background: #202020;\n+  \n }\n \n"
+                },
+                {
+                    "date": 1755539832265,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -53,7 +53,7 @@\n   bottom: none;\n   text-transform: unset;\n   transition: all 0.3s ease-in-out;\n   background: #202020;\n-  \n+  color: #fff;\n }\n \n"
+                },
+                {
+                    "date": 1755539840910,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -54,6 +54,8 @@\n   text-transform: unset;\n   transition: all 0.3s ease-in-out;\n   background: #202020;\n   color: #fff;\n+  background-repeat: 1.5rem;\n+  \n }\n \n"
+                },
+                {
+                    "date": 1755539847093,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -54,8 +54,8 @@\n   text-transform: unset;\n   transition: all 0.3s ease-in-out;\n   background: #202020;\n   color: #fff;\n-  background-repeat: 1.5rem;\n-  \n+  background-ra: 1.5rem;\n+\n }\n \n"
+                },
+                {
+                    "date": 1755539852827,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -54,8 +54,8 @@\n   text-transform: unset;\n   transition: all 0.3s ease-in-out;\n   background: #202020;\n   color: #fff;\n-  background-ra: 1.5rem;\n+  border-radius: 1.5rem;\n \n }\n \n"
+                },
+                {
+                    "date": 1755539860427,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -55,7 +55,8 @@\n   transition: all 0.3s ease-in-out;\n   background: #202020;\n   color: #fff;\n   border-radius: 1.5rem;\n+  bw\n \n }\n \n"
+                },
+                {
+                    "date": 1755539888784,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -55,8 +55,9 @@\n   transition: all 0.3s ease-in-out;\n   background: #202020;\n   color: #fff;\n   border-radius: 1.5rem;\n-  bw\n+  border-width: 0.1rem;\n+  border-style: solid;\n \n }\n \n"
+                },
+                {
+                    "date": 1755539894064,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -57,7 +57,8 @@\n   color: #fff;\n   border-radius: 1.5rem;\n   border-width: 0.1rem;\n   border-style: solid;\n+  -webkit\n \n }\n \n"
+                },
+                {
+                    "date": 1755539906465,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -57,8 +57,8 @@\n   color: #fff;\n   border-radius: 1.5rem;\n   border-width: 0.1rem;\n   border-style: solid;\n-  -webkit\n+  -webkit-border-radius: 1.5rem;\n \n }\n \n"
+                },
+                {
+                    "date": 1755539919040,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -58,7 +58,8 @@\n   border-radius: 1.5rem;\n   border-width: 0.1rem;\n   border-style: solid;\n   -webkit-border-radius: 1.5rem;\n+  -moz\n \n }\n \n"
+                },
+                {
+                    "date": 1755539929145,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -58,8 +58,9 @@\n   border-radius: 1.5rem;\n   border-width: 0.1rem;\n   border-style: solid;\n   -webkit-border-radius: 1.5rem;\n-  -moz\n+  -moz-border-radius: 1.5rem;\n+  \n \n }\n \n"
+                },
+                {
+                    "date": 1755539940462,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -59,8 +59,9 @@\n   border-width: 0.1rem;\n   border-style: solid;\n   -webkit-border-radius: 1.5rem;\n   -moz-border-radius: 1.5rem;\n+  -ms-border-radius: 1,5rem;\n   \n \n }\n \n"
+                },
+                {
+                    "date": 1755539950526,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -60,8 +60,8 @@\n   border-style: solid;\n   -webkit-border-radius: 1.5rem;\n   -moz-border-radius: 1.5rem;\n   -ms-border-radius: 1,5rem;\n-  \n+  -o-border-radius: 1,5rem\n \n }\n \n"
+                },
+                {
+                    "date": 1755539959969,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -60,8 +60,9 @@\n   border-style: solid;\n   -webkit-border-radius: 1.5rem;\n   -moz-border-radius: 1.5rem;\n   -ms-border-radius: 1,5rem;\n-  -o-border-radius: 1,5rem\n+  -o-border-radius: 1.5rem;\n+  mt\n \n }\n \n"
+                },
+                {
+                    "date": 1755539996457,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -61,8 +61,12 @@\n   -webkit-border-radius: 1.5rem;\n   -moz-border-radius: 1.5rem;\n   -ms-border-radius: 1,5rem;\n   -o-border-radius: 1.5rem;\n-  mt\n+  margin-top: 1.6rem;\n \n }\n \n+.container {\n+  \n+}\n+\n"
+                },
+                {
+                    "date": 1755540002203,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -66,7 +66,7 @@\n \n }\n \n .container {\n-  \n+  min-width: 140rem;\n }\n \n"
+                },
+                {
+                    "date": 1755540007429,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -67,6 +67,7 @@\n }\n \n .container {\n   min-width: 140rem;\n+  mar\n }\n \n"
+                },
+                {
+                    "date": 1755543457935,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -67,7 +67,9 @@\n }\n \n .container {\n   min-width: 140rem;\n-  mar\n+  margin: auto;\n }\n \n+.g\n+\n"
+                },
+                {
+                    "date": 1755543463202,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -70,6 +70,10 @@\n   min-width: 140rem;\n   margin: auto;\n }\n \n-.g\n+.grid {\n+  display: grid;\n+}\n \n+\n+\n"
+                },
+                {
+                    "date": 1755543469875,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -74,6 +74,6 @@\n .grid {\n   display: grid;\n }\n \n+.grid-two-\n \n-\n"
+                },
+                {
+                    "date": 1755543475299,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -74,6 +74,8 @@\n .grid {\n   display: grid;\n }\n \n-.grid-two-\n+.grid-two-cols {\n+  grid\n+}\n \n"
+                },
+                {
+                    "date": 1755543484228,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -75,7 +75,7 @@\n   display: grid;\n }\n \n .grid-two-cols {\n-  grid\n+  grid-template-columns: repeat(2,1fr);\n }\n \n"
+                },
+                {
+                    "date": 1755543492746,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -78,4 +78,8 @@\n .grid-two-cols {\n   grid-template-columns: repeat(2,1fr);\n }\n \n+.grid-two-cols {\n+  grid-template-columns: repeat(2,1fr);\n+}\n+\n"
+                },
+                {
+                    "date": 1755543499585,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -78,8 +78,8 @@\n .grid-two-cols {\n   grid-template-columns: repeat(2,1fr);\n }\n \n-.grid-two-cols {\n-  grid-template-columns: repeat(2,1fr);\n+.grid-three-cols {\n+  grid-template-columns: repeat(3,1fr);\n }\n \n"
+                },
+                {
+                    "date": 1755543535612,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -82,4 +82,8 @@\n .grid-three-cols {\n   grid-template-columns: repeat(3,1fr);\n }\n \n+.grid-three-cols {\n+  grid-template-columns: repeat(3,1fr);\n+}\n+\n"
+                },
+                {
+                    "date": 1755543540989,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -82,8 +82,8 @@\n .grid-three-cols {\n   grid-template-columns: repeat(3,1fr);\n }\n \n-.grid-three-cols {\n-  grid-template-columns: repeat(3,1fr);\n+.grid-four-cols {\n+  grid-template-columns: repeat(4,1fr);\n }\n \n"
+                },
+                {
+                    "date": 1755543559755,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -86,4 +86,8 @@\n .grid-four-cols {\n   grid-template-columns: repeat(4,1fr);\n }\n \n+header {\n+  height: 10rem;\n+}\n+\n"
+                },
+                {
+                    "date": 1755543570581,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -88,6 +88,7 @@\n }\n \n header {\n   height: 10rem;\n+  box-shadow: rgba;\n }\n \n"
+                },
+                {
+                    "date": 1755543580273,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -88,7 +88,7 @@\n }\n \n header {\n   height: 10rem;\n-  box-shadow: rgba;\n+  box-shadow: rgba(33, , blue, alpha);\n }\n \n"
+                },
+                {
+                    "date": 1755543585620,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -88,7 +88,7 @@\n }\n \n header {\n   height: 10rem;\n-  box-shadow: rgba(33, , blue, alpha);\n+  box-shadow: rgba(33, 35, 38, alpha);\n }\n \n"
+                },
+                {
+                    "date": 1755543590775,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -88,7 +88,7 @@\n }\n \n header {\n   height: 10rem;\n-  box-shadow: rgba(33, 35, 38, alpha);\n+  box-shadow: rgba(33, 35, 38, 0.1);\n }\n \n"
+                },
+                {
+                    "date": 1755543596522,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -89,6 +89,7 @@\n \n header {\n   height: 10rem;\n   box-shadow: rgba(33, 35, 38, 0.1);\n+  background-color: ;\n }\n \n"
+                },
+                {
+                    "date": 1755543603751,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,96 @@\n+* {\n+  padding: 0;\n+  margin: 0;\n+  box-sizing: border-box;\n+}\n+\n+:root {\n+  --bg-color: #202020;\n+}\n+\n+html {\n+  font-size: 62.5%;\n+  font-family: 'urbanist';\n+}\n+body {\n+  background-color: #000;\n+}\n+\n+h1,h2,h3,h4,h5 {\n+  color: #fff;\n+}\n+\n+p,li,a,button {\n+  font-size: 1.7rem;\n+  letter-spacing: 0.1rem;\n+  line-height: 1.6;\n+  color: #fff;\n+}\n+\n+li {\n+  list-style: none;\n+}\n+\n+a {\n+  color: #000;\n+\n+  &:hover {\n+    color: #2e86c1;\n+  }\n+}\n+\n+button {\n+  display: flex;\n+  gap: 1.2rem;\n+  align-items: center;\n+  font-family: inherit;\n+  font-weight: 500;\n+  line-height: 1.5;\n+  cursor: pointer;\n+  padding: 0.6rem 2.4rem;\n+  text-align: center;\n+  outline: none;\n+  bottom: none;\n+  text-transform: unset;\n+  transition: all 0.3s ease-in-out;\n+  background: #202020;\n+  color: #fff;\n+  border-radius: 1.5rem;\n+  border-width: 0.1rem;\n+  border-style: solid;\n+  -webkit-border-radius: 1.5rem;\n+  -moz-border-radius: 1.5rem;\n+  -ms-border-radius: 1,5rem;\n+  -o-border-radius: 1.5rem;\n+  margin-top: 1.6rem;\n+\n+}\n+\n+.container {\n+  min-width: 140rem;\n+  margin: auto;\n+}\n+\n+.grid {\n+  display: grid;\n+}\n+\n+.grid-two-cols {\n+  grid-template-columns: repeat(2,1fr);\n+}\n+\n+.grid-three-cols {\n+  grid-template-columns: repeat(3,1fr);\n+}\n+\n+.grid-four-cols {\n+  grid-template-columns: repeat(4,1fr);\n+}\n+\n+header {\n+  height: 10rem;\n+  box-shadow: rgba(33, 35, 38, 0.1);\n+  background-color: #202020;\n+  width: 100%;\n+}\n+\n"
+                },
+                {
+                    "date": 1755543610455,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -91,101 +91,8 @@\n   height: 10rem;\n   box-shadow: rgba(33, 35, 38, 0.1);\n   background-color: #202020;\n   width: 100%;\n-}\n \n-* {\n-  padding: 0;\n-  margin: 0;\n-  box-sizing: border-box;\n+  &\n }\n \n-:root {\n-  --bg-color: #202020;\n-}\n-\n-html {\n-  font-size: 62.5%;\n-  font-family: 'urbanist';\n-}\n-body {\n-  background-color: #000;\n-}\n-\n-h1,h2,h3,h4,h5 {\n-  color: #fff;\n-}\n-\n-p,li,a,button {\n-  font-size: 1.7rem;\n-  letter-spacing: 0.1rem;\n-  line-height: 1.6;\n-  color: #fff;\n-}\n-\n-li {\n-  list-style: none;\n-}\n-\n-a {\n-  color: #000;\n-\n-  &:hover {\n-    color: #2e86c1;\n-  }\n-}\n-\n-button {\n-  display: flex;\n-  gap: 1.2rem;\n-  align-items: center;\n-  font-family: inherit;\n-  font-weight: 500;\n-  line-height: 1.5;\n-  cursor: pointer;\n-  padding: 0.6rem 2.4rem;\n-  text-align: center;\n-  outline: none;\n-  bottom: none;\n-  text-transform: unset;\n-  transition: all 0.3s ease-in-out;\n-  background: #202020;\n-  color: #fff;\n-  border-radius: 1.5rem;\n-  border-width: 0.1rem;\n-  border-style: solid;\n-  -webkit-border-radius: 1.5rem;\n-  -moz-border-radius: 1.5rem;\n-  -ms-border-radius: 1,5rem;\n-  -o-border-radius: 1.5rem;\n-  margin-top: 1.6rem;\n-\n-}\n-\n-.container {\n-  min-width: 140rem;\n-  margin: auto;\n-}\n-\n-.grid {\n-  display: grid;\n-}\n-\n-.grid-two-cols {\n-  grid-template-columns: repeat(2,1fr);\n-}\n-\n-.grid-three-cols {\n-  grid-template-columns: repeat(3,1fr);\n-}\n-\n-.grid-four-cols {\n-  grid-template-columns: repeat(4,1fr);\n-}\n-\n-header {\n-  height: 10rem;\n-  box-shadow: rgba(33, 35, 38, 0.1);\n-  background-color: ;\n-}\n-\n"
+                },
+                {
+                    "date": 1755543619248,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -92,7 +92,9 @@\n   box-shadow: rgba(33, 35, 38, 0.1);\n   background-color: #202020;\n   width: 100%;\n \n-  &\n+  & .container {\n+    height: 10rem;\n+  }\n }\n \n"
+                },
+                {
+                    "date": 1755543625704,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -97,4 +97,6 @@\n     height: 10rem;\n   }\n }\n \n+.navbar\n+\n"
+                },
+                {
+                    "date": 1755543631931,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -97,6 +97,8 @@\n     height: 10rem;\n   }\n }\n \n-.navbar\n+.navbar-grid {\n+  grid\n+}\n \n"
+                },
+                {
+                    "date": 1755543638357,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -98,7 +98,7 @@\n   }\n }\n \n .navbar-grid {\n-  grid\n+  grid-template-columns: 0 ;\n }\n \n"
+                },
+                {
+                    "date": 1755543643900,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -98,7 +98,7 @@\n   }\n }\n \n .navbar-grid {\n-  grid-template-columns: 0 ;\n+  grid-template-columns: 0 5fr 1fr;\n }\n \n"
+                },
+                {
+                    "date": 1755543688916,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -88,9 +88,9 @@\n }\n \n header {\n   height: 10rem;\n-  box-shadow: rgba(33, 35, 38, 0.1);\n+  box-shadow: rgba(33, 35, 38, 0.1) 0px;\n   background-color: #202020;\n   width: 100%;\n \n   & .container {\n"
+                },
+                {
+                    "date": 1755543697153,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -88,9 +88,9 @@\n }\n \n header {\n   height: 10rem;\n-  box-shadow: rgba(33, 35, 38, 0.1) 0px;\n+  box-shadow: rgba(33, 35, 38, 0.1) 0px 10px 10px -10px;\n   background-color: #202020;\n   width: 100%;\n \n   & .container {\n"
+                },
+                {
+                    "date": 1755543733849,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -98,7 +98,7 @@\n   }\n }\n \n .navbar-grid {\n-  grid-template-columns: 0 5fr 1fr;\n+  grid-template-columns: 0.5fr 1fr;\n }\n \n"
+                },
+                {
+                    "date": 1755543805534,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -101,4 +101,6 @@\n .navbar-grid {\n   grid-template-columns: 0.5fr 1fr;\n }\n \n+\n+\n"
+                },
+                {
+                    "date": 1755543813219,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -102,5 +102,7 @@\n   grid-template-columns: 0.5fr 1fr;\n }\n \n \n-\n+nav ul {\n+  display: flex;\n+}\n"
+                },
+                {
+                    "date": 1755543818754,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -104,5 +104,6 @@\n \n \n nav ul {\n   display: flex;\n+  justify-content: end;\n }\n"
+                },
+                {
+                    "date": 1755543824732,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -105,5 +105,6 @@\n \n nav ul {\n   display: flex;\n   justify-content: end;\n+  gap: 3.2rem;\n }\n"
+                },
+                {
+                    "date": 1755543830650,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,111 @@\n+* {\n+  padding: 0;\n+  margin: 0;\n+  box-sizing: border-box;\n+}\n+\n+:root {\n+  --bg-color: #202020;\n+}\n+\n+html {\n+  font-size: 62.5%;\n+  font-family: 'urbanist';\n+}\n+body {\n+  background-color: #000;\n+}\n+\n+h1,h2,h3,h4,h5 {\n+  color: #fff;\n+}\n+\n+p,li,a,button {\n+  font-size: 1.7rem;\n+  letter-spacing: 0.1rem;\n+  line-height: 1.6;\n+  color: #fff;\n+}\n+\n+li {\n+  list-style: none;\n+}\n+\n+a {\n+  color: #000;\n+\n+  &:hover {\n+    color: #2e86c1;\n+  }\n+}\n+\n+button {\n+  display: flex;\n+  gap: 1.2rem;\n+  align-items: center;\n+  font-family: inherit;\n+  font-weight: 500;\n+  line-height: 1.5;\n+  cursor: pointer;\n+  padding: 0.6rem 2.4rem;\n+  text-align: center;\n+  outline: none;\n+  bottom: none;\n+  text-transform: unset;\n+  transition: all 0.3s ease-in-out;\n+  background: #202020;\n+  color: #fff;\n+  border-radius: 1.5rem;\n+  border-width: 0.1rem;\n+  border-style: solid;\n+  -webkit-border-radius: 1.5rem;\n+  -moz-border-radius: 1.5rem;\n+  -ms-border-radius: 1,5rem;\n+  -o-border-radius: 1.5rem;\n+  margin-top: 1.6rem;\n+\n+}\n+\n+.container {\n+  min-width: 140rem;\n+  margin: auto;\n+}\n+\n+.grid {\n+  display: grid;\n+}\n+\n+.grid-two-cols {\n+  grid-template-columns: repeat(2,1fr);\n+}\n+\n+.grid-three-cols {\n+  grid-template-columns: repeat(3,1fr);\n+}\n+\n+.grid-four-cols {\n+  grid-template-columns: repeat(4,1fr);\n+}\n+\n+header {\n+  height: 10rem;\n+  box-shadow: rgba(33, 35, 38, 0.1) 0px 10px 10px -10px;\n+  background-color: #202020;\n+  width: 100%;\n+\n+  & .container {\n+    height: 10rem;\n+  }\n+}\n+\n+.navbar-grid {\n+  grid-template-columns: 0.5fr 1fr;\n+}\n+\n+\n+nav ul {\n+  display: flex;\n+  justify-content: end;\n+  gap: 3.2rem;\n+  color: #fff;\n+}\n"
+                },
+                {
+                    "date": 1755543838341,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -107,115 +107,9 @@\n   display: flex;\n   justify-content: end;\n   gap: 3.2rem;\n   color: #fff;\n-}\n-* {\n-  padding: 0;\n-  margin: 0;\n-  box-sizing: border-box;\n-}\n \n-:root {\n-  --bg-color: #202020;\n-}\n-\n-html {\n-  font-size: 62.5%;\n-  font-family: 'urbanist';\n-}\n-body {\n-  background-color: #000;\n-}\n-\n-h1,h2,h3,h4,h5 {\n-  color: #fff;\n-}\n-\n-p,li,a,button {\n-  font-size: 1.7rem;\n-  letter-spacing: 0.1rem;\n-  line-height: 1.6;\n-  color: #fff;\n-}\n-\n-li {\n-  list-style: none;\n-}\n-\n-a {\n-  color: #000;\n-\n-  &:hover {\n-    color: #2e86c1;\n+  & li a {\n+    \n   }\n }\n-\n-button {\n-  display: flex;\n-  gap: 1.2rem;\n-  align-items: center;\n-  font-family: inherit;\n-  font-weight: 500;\n-  line-height: 1.5;\n-  cursor: pointer;\n-  padding: 0.6rem 2.4rem;\n-  text-align: center;\n-  outline: none;\n-  bottom: none;\n-  text-transform: unset;\n-  transition: all 0.3s ease-in-out;\n-  background: #202020;\n-  color: #fff;\n-  border-radius: 1.5rem;\n-  border-width: 0.1rem;\n-  border-style: solid;\n-  -webkit-border-radius: 1.5rem;\n-  -moz-border-radius: 1.5rem;\n-  -ms-border-radius: 1,5rem;\n-  -o-border-radius: 1.5rem;\n-  margin-top: 1.6rem;\n-\n-}\n-\n-.container {\n-  min-width: 140rem;\n-  margin: auto;\n-}\n-\n-.grid {\n-  display: grid;\n-}\n-\n-.grid-two-cols {\n-  grid-template-columns: repeat(2,1fr);\n-}\n-\n-.grid-three-cols {\n-  grid-template-columns: repeat(3,1fr);\n-}\n-\n-.grid-four-cols {\n-  grid-template-columns: repeat(4,1fr);\n-}\n-\n-header {\n-  height: 10rem;\n-  box-shadow: rgba(33, 35, 38, 0.1) 0px 10px 10px -10px;\n-  background-color: #202020;\n-  width: 100%;\n-\n-  & .container {\n-    height: 10rem;\n-  }\n-}\n-\n-.navbar-grid {\n-  grid-template-columns: 0.5fr 1fr;\n-}\n-\n-\n-nav ul {\n-  display: flex;\n-  justify-content: end;\n-  gap: 3.2rem;\n-}\n"
+                },
+                {
+                    "date": 1755543845236,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -109,7 +109,7 @@\n   gap: 3.2rem;\n   color: #fff;\n \n   & li a {\n-    \n+    color: ;\n   }\n }\n"
+                },
+                {
+                    "date": 1755543864821,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -109,7 +109,11 @@\n   gap: 3.2rem;\n   color: #fff;\n \n   & li a {\n-    color: ;\n+    color: #fff;\n   }\n }\n+\n+.ham-menu {\n+  display: none;\n+}\n"
+                },
+                {
+                    "date": 1755572582788,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -32,11 +32,11 @@\n }\n \n a {\n   color: #000;\n-\n+/* \n   &:hover {\n-    color: #2e86c1;\n+    color: #2e86c1; */\n   }\n }\n \n button {\n"
+                },
+                {
+                    "date": 1755572589107,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -32,12 +32,12 @@\n }\n \n a {\n   color: #000;\n-/* \n-  &:hover {\n-    color: #2e86c1; */\n-  }\n+\n+  /* &:hover {\n+    color: #2e86c1;\n+  } */\n }\n \n button {\n   display: flex;\n"
+                },
+                {
+                    "date": 1755572601287,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -92,11 +92,11 @@\n   box-shadow: rgba(33, 35, 38, 0.1) 0px 10px 10px -10px;\n   background-color: #202020;\n   width: 100%;\n \n-  & .container {\n+  /* & .container {\n     height: 10rem;\n-  }\n+  } */\n }\n \n .navbar-grid {\n   grid-template-columns: 0.5fr 1fr;\n"
+                },
+                {
+                    "date": 1755572754113,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-* {\n+/* * {\n   padding: 0;\n   margin: 0;\n   box-sizing: border-box;\n }\n@@ -108,12 +108,12 @@\n   justify-content: end;\n   gap: 3.2rem;\n   color: #fff;\n \n-  & li a {\n+  /* & li a {\n     color: #fff;\n-  }\n+  } */\n }\n \n .ham-menu {\n   display: none;\n-}\n+} */\n"
+                },
+                {
+                    "date": 1755572761003,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,119 +0,0 @@\n-/* * {\n-  padding: 0;\n-  margin: 0;\n-  box-sizing: border-box;\n-}\n-\n-:root {\n-  --bg-color: #202020;\n-}\n-\n-html {\n-  font-size: 62.5%;\n-  font-family: 'urbanist';\n-}\n-body {\n-  background-color: #000;\n-}\n-\n-h1,h2,h3,h4,h5 {\n-  color: #fff;\n-}\n-\n-p,li,a,button {\n-  font-size: 1.7rem;\n-  letter-spacing: 0.1rem;\n-  line-height: 1.6;\n-  color: #fff;\n-}\n-\n-li {\n-  list-style: none;\n-}\n-\n-a {\n-  color: #000;\n-\n-  /* &:hover {\n-    color: #2e86c1;\n-  } */\n-}\n-\n-button {\n-  display: flex;\n-  gap: 1.2rem;\n-  align-items: center;\n-  font-family: inherit;\n-  font-weight: 500;\n-  line-height: 1.5;\n-  cursor: pointer;\n-  padding: 0.6rem 2.4rem;\n-  text-align: center;\n-  outline: none;\n-  bottom: none;\n-  text-transform: unset;\n-  transition: all 0.3s ease-in-out;\n-  background: #202020;\n-  color: #fff;\n-  border-radius: 1.5rem;\n-  border-width: 0.1rem;\n-  border-style: solid;\n-  -webkit-border-radius: 1.5rem;\n-  -moz-border-radius: 1.5rem;\n-  -ms-border-radius: 1,5rem;\n-  -o-border-radius: 1.5rem;\n-  margin-top: 1.6rem;\n-\n-}\n-\n-.container {\n-  min-width: 140rem;\n-  margin: auto;\n-}\n-\n-.grid {\n-  display: grid;\n-}\n-\n-.grid-two-cols {\n-  grid-template-columns: repeat(2,1fr);\n-}\n-\n-.grid-three-cols {\n-  grid-template-columns: repeat(3,1fr);\n-}\n-\n-.grid-four-cols {\n-  grid-template-columns: repeat(4,1fr);\n-}\n-\n-header {\n-  height: 10rem;\n-  box-shadow: rgba(33, 35, 38, 0.1) 0px 10px 10px -10px;\n-  background-color: #202020;\n-  width: 100%;\n-\n-  /* & .container {\n-    height: 10rem;\n-  } */\n-}\n-\n-.navbar-grid {\n-  grid-template-columns: 0.5fr 1fr;\n-}\n-\n-\n-nav ul {\n-  display: flex;\n-  justify-content: end;\n-  gap: 3.2rem;\n-  color: #fff;\n-\n-  /* & li a {\n-    color: #fff;\n-  } */\n-}\n-\n-.ham-menu {\n-  display: none;\n-} */\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755572767165,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +0,0 @@\n-\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755572772206,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,1 @@\n-\n+<!\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755572778244,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,119 @@\n-<!\n\\ No newline at end of file\n+* {\n+  padding: 0;\n+  margin: 0;\n+  box-sizing: border-box;\n+}\n+\n+:root {\n+  --bg-color: #202020;\n+}\n+\n+html {\n+  font-size: 62.5%;\n+  font-family: 'urbanist';\n+}\n+body {\n+  background-color: #000;\n+}\n+\n+h1,h2,h3,h4,h5 {\n+  color: #fff;\n+}\n+\n+p,li,a,button {\n+  font-size: 1.7rem;\n+  letter-spacing: 0.1rem;\n+  line-height: 1.6;\n+  color: #fff;\n+}\n+\n+li {\n+  list-style: none;\n+}\n+\n+a {\n+  color: #000;\n+\n+  /* &:hover {\n+    color: #2e86c1;\n+  } */\n+}\n+\n+button {\n+  display: flex;\n+  gap: 1.2rem;\n+  align-items: center;\n+  font-family: inherit;\n+  font-weight: 500;\n+  line-height: 1.5;\n+  cursor: pointer;\n+  padding: 0.6rem 2.4rem;\n+  text-align: center;\n+  outline: none;\n+  bottom: none;\n+  text-transform: unset;\n+  transition: all 0.3s ease-in-out;\n+  background: #202020;\n+  color: #fff;\n+  border-radius: 1.5rem;\n+  border-width: 0.1rem;\n+  border-style: solid;\n+  -webkit-border-radius: 1.5rem;\n+  -moz-border-radius: 1.5rem;\n+  -ms-border-radius: 1,5rem;\n+  -o-border-radius: 1.5rem;\n+  margin-top: 1.6rem;\n+\n+}\n+\n+.container {\n+  min-width: 140rem;\n+  margin: auto;\n+}\n+\n+.grid {\n+  display: grid;\n+}\n+\n+.grid-two-cols {\n+  grid-template-columns: repeat(2,1fr);\n+}\n+\n+.grid-three-cols {\n+  grid-template-columns: repeat(3,1fr);\n+}\n+\n+.grid-four-cols {\n+  grid-template-columns: repeat(4,1fr);\n+}\n+\n+header {\n+  height: 10rem;\n+  box-shadow: rgba(33, 35, 38, 0.1) 0px 10px 10px -10px;\n+  background-color: #202020;\n+  width: 100%;\n+\n+  /* & .container {\n+    height: 10rem;\n+  } */\n+}\n+\n+.navbar-grid {\n+  grid-template-columns: 0.5fr 1fr;\n+}\n+\n+\n+nav ul {\n+  display: flex;\n+  justify-content: end;\n+  gap: 3.2rem;\n+  color: #fff;\n+\n+  /* & li a {\n+    color: #fff;\n+  } */\n+}\n+\n+.ham-menu {\n+  display: none;\n+}\n"
+                },
+                {
+                    "date": 1755572785585,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-* {\n+/* * {\n   padding: 0;\n   margin: 0;\n   box-sizing: border-box;\n }\n@@ -28,9 +28,9 @@\n }\n \n li {\n   list-style: none;\n-}\n+} */\n \n a {\n   color: #000;\n \n"
+                },
+                {
+                    "date": 1755572791735,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -30,15 +30,15 @@\n li {\n   list-style: none;\n } */\n \n-a {\n+/* a {\n   color: #000;\n \n-  /* &:hover {\n+  &:hover {\n     color: #2e86c1;\n-  } */\n-}\n+  }\n+} */\n \n button {\n   display: flex;\n   gap: 1.2rem;\n"
+                },
+                {
+                    "date": 1755572802681,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -38,9 +38,9 @@\n     color: #2e86c1;\n   }\n } */\n \n-button {\n+/* button {\n   display: flex;\n   gap: 1.2rem;\n   align-items: center;\n   font-family: inherit;\n@@ -84,9 +84,9 @@\n }\n \n .grid-four-cols {\n   grid-template-columns: repeat(4,1fr);\n-}\n+} */\n \n header {\n   height: 10rem;\n   box-shadow: rgba(33, 35, 38, 0.1) 0px 10px 10px -10px;\n"
+                },
+                {
+                    "date": 1755572809648,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -86,18 +86,18 @@\n .grid-four-cols {\n   grid-template-columns: repeat(4,1fr);\n } */\n \n-header {\n+/* header {\n   height: 10rem;\n   box-shadow: rgba(33, 35, 38, 0.1) 0px 10px 10px -10px;\n   background-color: #202020;\n   width: 100%;\n \n-  /* & .container {\n+  & .container {\n     height: 10rem;\n-  } */\n-}\n+  }\n+} */\n \n .navbar-grid {\n   grid-template-columns: 0.5fr 1fr;\n }\n"
+                },
+                {
+                    "date": 1755572815281,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -97,22 +97,22 @@\n     height: 10rem;\n   }\n } */\n \n-.navbar-grid {\n+/* .navbar-grid {\n   grid-template-columns: 0.5fr 1fr;\n-}\n+} */\n \n \n nav ul {\n   display: flex;\n   justify-content: end;\n   gap: 3.2rem;\n   color: #fff;\n \n-  /* & li a {\n+  & li a {\n     color: #fff;\n-  } */\n+  }\n }\n \n .ham-menu {\n   display: none;\n"
+                },
+                {
+                    "date": 1755573518970,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-/* * {\n+ {\n   padding: 0;\n   margin: 0;\n   box-sizing: border-box;\n }\n@@ -102,9 +102,9 @@\n   grid-template-columns: 0.5fr 1fr;\n } */\n \n \n-nav ul {\n+/* nav ul {\n   display: flex;\n   justify-content: end;\n   gap: 3.2rem;\n   color: #fff;\n@@ -115,5 +115,5 @@\n }\n \n .ham-menu {\n   display: none;\n-}\n+} */\n"
+                },
+                {
+                    "date": 1755573525978,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -28,17 +28,17 @@\n }\n \n li {\n   list-style: none;\n-} */\n+} \n \n-/* a {\n+a {\n   color: #000;\n \n   &:hover {\n     color: #2e86c1;\n   }\n-} */\n+} \n \n /* button {\n   display: flex;\n   gap: 1.2rem;\n"
+                },
+                {
+                    "date": 1755573532900,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -38,9 +38,9 @@\n     color: #2e86c1;\n   }\n } \n \n-/* button {\n+ button {\n   display: flex;\n   gap: 1.2rem;\n   align-items: center;\n   font-family: inherit;\n@@ -84,9 +84,9 @@\n }\n \n .grid-four-cols {\n   grid-template-columns: repeat(4,1fr);\n-} */\n+} \n \n /* header {\n   height: 10rem;\n   box-shadow: rgba(33, 35, 38, 0.1) 0px 10px 10px -10px;\n"
+                },
+                {
+                    "date": 1755573538955,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -86,20 +86,20 @@\n .grid-four-cols {\n   grid-template-columns: repeat(4,1fr);\n } \n \n-/* header {\n+header {\n   height: 10rem;\n   box-shadow: rgba(33, 35, 38, 0.1) 0px 10px 10px -10px;\n   background-color: #202020;\n   width: 100%;\n \n   & .container {\n     height: 10rem;\n   }\n-} */\n+}\n \n-/* .navbar-grid {\n+.navbar-grid {\n   grid-template-columns: 0.5fr 1fr;\n } */\n \n \n"
+                },
+                {
+                    "date": 1755573546610,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -99,12 +99,11 @@\n }\n \n .navbar-grid {\n   grid-template-columns: 0.5fr 1fr;\n-} */\n+}\n \n-\n-/* nav ul {\n+ nav ul {\n   display: flex;\n   justify-content: end;\n   gap: 3.2rem;\n   color: #fff;\n@@ -115,5 +114,5 @@\n }\n \n .ham-menu {\n   display: none;\n-} */\n+}\n"
+                },
+                {
+                    "date": 1755573561929,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n- {\n+* {\n   padding: 0;\n   margin: 0;\n   box-sizing: border-box;\n }\n"
+                },
+                {
+                    "date": 1755573627838,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -66,9 +66,9 @@\n \n }\n \n .container {\n-  min-width: 140rem;\n+  min-width: 120rem;\n   margin: auto;\n }\n \n .grid {\n"
+                },
+                {
+                    "date": 1755573634987,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -66,9 +66,9 @@\n \n }\n \n .container {\n-  min-width: 120rem;\n+  min-width: 100rem;\n   margin: auto;\n }\n \n .grid {\n"
+                },
+                {
+                    "date": 1755573823834,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -66,8 +66,9 @@\n \n }\n \n .container {\n+  /* min-width: 100rem; */\n   min-width: 100rem;\n   margin: auto;\n }\n \n"
+                },
+                {
+                    "date": 1755573829428,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -67,9 +67,9 @@\n }\n \n .container {\n   /* min-width: 100rem; */\n-  min-width: 100rem;\n+  max-width: 120rem;\n   margin: auto;\n }\n \n .grid {\n"
+                },
+                {
+                    "date": 1755574391780,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -32,8 +32,9 @@\n } \n \n a {\n   color: #000;\n+  text-decoration: none;\n \n   &:hover {\n     color: #2e86c1;\n   }\n"
+                },
+                {
+                    "date": 1755575601197,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -117,4 +117,7 @@\n \n .ham-menu {\n   display: none;\n }\n+\n+\n+/* hero section */\n"
+                },
+                {
+                    "date": 1755575610553,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -120,4 +120,8 @@\n }\n \n \n /* hero section */\n+\n+.hero-section .container {\n+  \n+}\n"
+                },
+                {
+                    "date": 1755575616405,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -122,6 +122,6 @@\n \n /* hero section */\n \n .hero-section .container {\n-  \n+  padding: 3.2rem;\n }\n"
+                },
+                {
+                    "date": 1755575621610,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -123,5 +123,6 @@\n /* hero section */\n \n .hero-section .container {\n   padding: 3.2rem;\n+  margin: 9re;\n }\n"
+                },
+                {
+                    "date": 1755575627322,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -123,6 +123,7 @@\n /* hero section */\n \n .hero-section .container {\n   padding: 3.2rem;\n-  margin: 9re;\n+  margin: 9rem auto;\n+  gap: ;\n }\n"
+                },
+                {
+                    "date": 1755575637107,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -124,6 +124,8 @@\n \n .hero-section .container {\n   padding: 3.2rem;\n   margin: 9rem auto;\n-  gap: ;\n+  gap: 6.4rem;\n }\n+\n+.paragraph\n"
+                },
+                {
+                    "date": 1755575649525,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -127,5 +127,7 @@\n   margin: 9rem auto;\n   gap: 6.4rem;\n }\n \n-.paragraph\n+.paragraph {\n+  margin: 3.2rem 0;\n+}\n"
+                },
+                {
+                    "date": 1755575656584,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -130,4 +130,8 @@\n \n .paragraph {\n   margin: 3.2rem 0;\n }\n+\n+.heading-xl {\n+  \n+}\n"
+                },
+                {
+                    "date": 1755575663302,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -132,6 +132,7 @@\n   margin: 3.2rem 0;\n }\n \n .heading-xl {\n+  font-family: inherit;\n   \n }\n"
+                },
+                {
+                    "date": 1755575669822,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -133,6 +133,6 @@\n }\n \n .heading-xl {\n   font-family: inherit;\n-  \n+  font-size: clamp;\n }\n"
+                },
+                {
+                    "date": 1755575677293,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -133,6 +133,6 @@\n }\n \n .heading-xl {\n   font-family: inherit;\n-  font-size: clamp;\n+  font-size: clamp(5.2rem);\n }\n"
+                },
+                {
+                    "date": 1755575685331,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -133,6 +133,6 @@\n }\n \n .heading-xl {\n   font-family: inherit;\n-  font-size: clamp(5.2rem);\n+  font-size: clamp(5.2rem,6vw, 4.);\n }\n"
+                },
+                {
+                    "date": 1755575706692,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -133,6 +133,7 @@\n }\n \n .heading-xl {\n   font-family: inherit;\n-  font-size: clamp(5.2rem,6vw, 4.);\n+  font-size: clamp(5.2rem,6vw, 4.241rem);\n+  fw\n }\n"
+                },
+                {
+                    "date": 1755575713143,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -134,6 +134,7 @@\n \n .heading-xl {\n   font-family: inherit;\n   font-size: clamp(5.2rem,6vw, 4.241rem);\n-  fw\n+  font-weight: 700;\n+  line-height: 1.15;\n }\n"
+                },
+                {
+                    "date": 1755575732740,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -137,4 +137,6 @@\n   font-size: clamp(5.2rem,6vw, 4.241rem);\n   font-weight: 700;\n   line-height: 1.15;\n }\n+\n+.hero\n"
+                },
+                {
+                    "date": 1755575739788,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -138,5 +138,7 @@\n   font-weight: 700;\n   line-height: 1.15;\n }\n \n-.hero\n+.hero-image {\n+  display: flex;\n+}\n"
+                },
+                {
+                    "date": 1755575746206,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -140,5 +140,6 @@\n }\n \n .hero-image {\n   display: flex;\n+  j\n }\n"
+                },
+                {
+                    "date": 1755575753320,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -140,6 +140,7 @@\n }\n \n .hero-image {\n   display: flex;\n-  j\n+  justify-content: center;\n+  alc\n }\n"
+                },
+                {
+                    "date": 1755575758585,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -141,6 +141,6 @@\n \n .hero-image {\n   display: flex;\n   justify-content: center;\n-  alc\n+  align-items: cs\n }\n"
+                },
+                {
+                    "date": 1755575768211,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -141,6 +141,8 @@\n \n .hero-image {\n   display: flex;\n   justify-content: center;\n-  align-items: cs\n+  align-items: center;\n }\n+\n+@media\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755575776947,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -144,5 +144,5 @@\n   justify-content: center;\n   align-items: center;\n }\n \n-@media\n\\ No newline at end of file\n+@media screen and (max-wi)\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755575782945,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -144,5 +144,5 @@\n   justify-content: center;\n   align-items: center;\n }\n \n-@media screen and (max-wi)\n\\ No newline at end of file\n+@media screen and (max-width: )\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755575788268,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -144,5 +144,7 @@\n   justify-content: center;\n   align-items: center;\n }\n \n-@media screen and (max-width: )\n\\ No newline at end of file\n+@media screen and (max-width: 990px) {\n+  \n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755575795500,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -145,6 +145,6 @@\n   align-items: center;\n }\n \n @media screen and (max-width: 990px) {\n-  \n+  .banner-column\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755575803185,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -145,6 +145,8 @@\n   align-items: center;\n }\n \n @media screen and (max-width: 990px) {\n-  .banner-column\n+  .banner-column {\n+    flex-direction: ;\n+  }\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755575820757,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -144,9 +144,10 @@\n   justify-content: center;\n   align-items: center;\n }\n \n+.container .banner\n @media screen and (max-width: 990px) {\n   .banner-column {\n-    flex-direction: ;\n+    flex-direction: column;\n   }\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755575826536,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -144,9 +144,11 @@\n   justify-content: center;\n   align-items: center;\n }\n \n-.container .banner\n+.container .banner-image {\n+  width: 1100%;\n+}\n @media screen and (max-width: 990px) {\n   .banner-column {\n     flex-direction: column;\n   }\n"
+                },
+                {
+                    "date": 1755575842568,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -145,11 +145,12 @@\n   align-items: center;\n }\n \n .container .banner-image {\n-  width: 1100%;\n+  width: 100%;\n }\n @media screen and (max-width: 990px) {\n   .banner-column {\n     flex-direction: column;\n   }\n+  .hero\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755575854035,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -151,6 +151,10 @@\n @media screen and (max-width: 990px) {\n   .banner-column {\n     flex-direction: column;\n   }\n-  .hero\n+  .hero-section {\n+    order: 1;\n+  }\n+\n+  .container\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755575860689,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -155,6 +155,8 @@\n   .hero-section {\n     order: 1;\n   }\n \n-  .container\n+  .container.banner-image {\n+    width: 80%;\n+  }\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755575868923,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -157,6 +157,7 @@\n   }\n \n   .container.banner-image {\n     width: 80%;\n+    order: 0;\n   }\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755575960514,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -89,9 +89,9 @@\n   grid-template-columns: repeat(4,1fr);\n } \n \n header {\n-  height: 10rem;\n+  height: 8rem;\n   box-shadow: rgba(33, 35, 38, 0.1) 0px 10px 10px -10px;\n   background-color: #202020;\n   width: 100%;\n \n"
+                },
+                {
+                    "date": 1755579723024,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -95,9 +95,9 @@\n   background-color: #202020;\n   width: 100%;\n \n   & .container {\n-    height: 10rem;\n+    height: 8rem;\n   }\n }\n \n .navbar-grid {\n@@ -159,5 +159,9 @@\n   .container.banner-image {\n     width: 80%;\n     order: 0;\n   }\n-}\n\\ No newline at end of file\n+}\n+\n+\n+/* about css */\n+\n"
+                },
+                {
+                    "date": 1755579729210,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -164,4 +164,7 @@\n \n \n /* about css */\n \n+.section-about {\n+  \n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579734590,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -165,6 +165,6 @@\n \n /* about css */\n \n .section-about {\n-  \n+  margin: ;\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579741080,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -165,6 +165,6 @@\n \n /* about css */\n \n .section-about {\n-  margin: ;\n+  margin: 0 auto 9rem auto;\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579749244,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -166,5 +166,9 @@\n /* about css */\n \n .section-about {\n   margin: 0 auto 9rem auto;\n+}\n+\n+.gradient-cards {\n+  \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579755221,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -169,6 +169,7 @@\n   margin: 0 auto 9rem auto;\n }\n \n .gradient-cards {\n-  \n+  display: grid;\n+  gtc\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579762077,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -170,6 +170,6 @@\n }\n \n .gradient-cards {\n   display: grid;\n-  gtc\n+  grid-template-columns: repeat(3,);\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579771887,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -170,6 +170,7 @@\n }\n \n .gradient-cards {\n   display: grid;\n-  grid-template-columns: repeat(3,);\n+  grid-template-columns: repeat(3,1fr);\n+  gap: 3.2rem;\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579784172,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -172,5 +172,7 @@\n .gradient-cards {\n   display: grid;\n   grid-template-columns: repeat(3,1fr);\n   gap: 3.2rem;\n-}\n\\ No newline at end of file\n+}\n+\n+@media screen and (max-width: 990px) \n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579792754,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -174,5 +174,7 @@\n   grid-template-columns: repeat(3,1fr);\n   gap: 3.2rem;\n }\n \n-@media screen and (max-width: 990px) \n\\ No newline at end of file\n+@media screen and (max-width: 991px)  {\n+  \n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579800580,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -175,6 +175,8 @@\n   gap: 3.2rem;\n }\n \n @media screen and (max-width: 991px)  {\n-  \n+  .gradient-cards {\n+    gts\n+  }\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579807545,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -176,7 +176,7 @@\n }\n \n @media screen and (max-width: 991px)  {\n   .gradient-cards {\n-    gts\n+    grid-template-columns: 1fr;\n   }\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579833000,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -178,5 +178,7 @@\n @media screen and (max-width: 991px)  {\n   .gradient-cards {\n     grid-template-columns: 1fr;\n   }\n-}\n\\ No newline at end of file\n+}\n+\n+.conta\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579838802,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -180,5 +180,7 @@\n     grid-template-columns: 1fr;\n   }\n }\n \n-.conta\n\\ No newline at end of file\n+.container-title {\n+  ta\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579849052,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -181,6 +181,8 @@\n   }\n }\n \n .container-title {\n-  ta\n+  text-align: center;\n+  padding: 0 !important\n+  ;\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579855724,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -182,7 +182,8 @@\n }\n \n .container-title {\n   text-align: center;\n-  padding: 0 !important\n-  ;\n+  padding: 0 !important;\n+  margin-bottom: 40px;\n+  \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579869669,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -184,6 +184,7 @@\n .container-title {\n   text-align: center;\n   padding: 0 !important;\n   margin-bottom: 40px;\n-  \n+  fs\n+\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579876862,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -184,7 +184,7 @@\n .container-title {\n   text-align: center;\n   padding: 0 !important;\n   margin-bottom: 40px;\n-  fs\n+  font-size: 40px;\n \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579882242,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -185,6 +185,7 @@\n   text-align: center;\n   padding: 0 !important;\n   margin-bottom: 40px;\n   font-size: 40px;\n+  color: ;\n \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579889811,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -185,7 +185,9 @@\n   text-align: center;\n   padding: 0 !important;\n   margin-bottom: 40px;\n   font-size: 40px;\n-  color: ;\n+  color: #fff;\n+  font-weight: 600;\n+  \n \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579900201,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -187,7 +187,11 @@\n   margin-bottom: 40px;\n   font-size: 40px;\n   color: #fff;\n   font-weight: 600;\n+  line-height: 60px;\n+\n+}\n+\n+.card {\n   \n-\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579907460,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -192,6 +192,7 @@\n \n }\n \n .card {\n+  min-width: 55rem;\n   \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579912658,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -192,7 +192,7 @@\n \n }\n \n .card {\n-  min-width: 55rem;\n-  \n+  max-width: 55rem;\n+\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579924245,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -193,6 +193,8 @@\n }\n \n .card {\n   max-width: 55rem;\n+  border: 0;\n \n+\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579931243,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -194,7 +194,9 @@\n \n .card {\n   max-width: 55rem;\n   border: 0;\n+  width: 100%;\n+  \n \n \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579937559,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -195,8 +195,8 @@\n .card {\n   max-width: 55rem;\n   border: 0;\n   width: 100%;\n-  \n+  margin-inline-start: ;\n \n \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579943363,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -195,8 +195,9 @@\n .card {\n   max-width: 55rem;\n   border: 0;\n   width: 100%;\n-  margin-inline-start: ;\n+  margin-inline: aut\n+  ;\n \n \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579949681,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -196,5 +196,5 @@\n   max-width: 55rem;\n   border: 0;\n   width: 100%;\n   margin-inline: aut0;\n-}\n\\ No newline at end of file\n+}\n"
+                },
+                {
+                    "date": 1755580099194,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -212,5 +212,5 @@\n   margin-bottom: 32px;\n }\n \n .bg-green-box,\n-.bg-white\n\\ No newline at end of file\n+.bg-white-\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1755538826465,
+            "name": "Commit-0",
+            "content": ""
+        }
+    ]
+}

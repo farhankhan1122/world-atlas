@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "MdPlace",
+    "title": "Find us",
+    "details": "New Delhi"
+  },
+  {
+    "icon": "IoCallSharp",
+    "title": "Call us",
+    "details": "8750095171"
+  },
+  {
+    "icon": "TbMailPlus",
+    "title": "Mail us",
+    "details": "farhankhan10794@gmail.com"
+  }
+]

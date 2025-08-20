@@ -1,0 +1,18 @@
+{
+    "sourceFile": "src/components/Layout/CountryDetails.jsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1755594579233,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1755594579233,
+            "name": "Commit-0",
+            "content": "import { useEffect, useState, useTransition } from \"react\";\nimport { NavLink, useParams } from \"react-router-dom\";\nimport { getCountryIndData } from \"../../api/postApi\";\nimport { Loader } from \"../UI/Loader\";\n\nexport const CountryDetails = () => {\n  const params = useParams();\n\n  const [isPending, startTransition] = useTransition();\n  const [country, setCountry] = useState();\n\n  useEffect(() => {\n    startTransition(async () => {\n      const res = await getCountryIndData(params.id);\n      console.log(res);\n      if (res.status === 200) {\n        setCountry(res.data[0]);\n      }\n\n      console.log(Object.keys(res.data[0].name.nativeName));\n    });\n  }, []);\n\n  if (isPending) return <Loader />;\n\n  console.log(params);\n  return (\n    <section className=\"card country-details-card container\">\n      <div className=\"container-card bg-white-box\">\n        {country && (\n          <div className=\"country-image grid grid-two-cols\">\n            <img\n              src={country.flags.svg}\n              alt={country.flags.alt}\n              className=\"flag\"\n            />\n            <div className=\"country-content\">\n              <p className=\"card-title\"> {country.name.official} </p>\n\n              <div className=\"infoContainer\">\n                <p>\n                  <span className=\"card-description\"> Native Names:</span>\n                  {Object.keys(country.name.nativeName)\n                    .map((key) => country.name.nativeName[key].common)\n                    .join(\", \")}\n                </p>\n                <p>\n                  <span className=\"card-description\"> Population: </span>\n                  {country.population.toLocaleString()}\n                </p>\n                <p>\n                  <span className=\"card-description\"> Region:</span>\n                  {country.region}\n                </p>\n                <p>\n                  <span className=\"card-description\"> Sub Region:</span>\n                  {country.subregion}\n                </p>\n                <p>\n                  <span className=\"card-description\"> Capital:</span>\n                  {country.capital}\n                </p>\n\n                <p>\n                  <span className=\"card-description\">Top Level Domain:</span>\n                  {country.tld[0]}\n                </p>\n                <p>\n                  <span className=\"card-description\"> Currencies: </span>\n                  {Object.keys(country.currencies)\n                    .map((curElem) => country.currencies[curElem].name)\n                    .join(\", \")}\n                </p>\n                <p>\n                  <span className=\"card-description\">Languages: </span>\n                  {Object.keys(country.languages)\n                    .map((key) => country.languages[key])\n                    .join(\", \")}\n                </p>\n              </div>\n            </div>\n          </div>\n        )}\n        <div className=\"country-card-backBtn\">\n          <NavLink to=\"/country\" className=\"backBtn\">\n            <button>Go Back</button>\n          </NavLink>\n        </div>\n      </div>\n    </section>\n  );\n};"
+        }
+    ]
+}

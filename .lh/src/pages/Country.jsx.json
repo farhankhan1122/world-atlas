@@ -1,0 +1,270 @@
+{
+    "sourceFile": "src/pages/Country.jsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 63,
+            "patches": [
+                {
+                    "date": 1755538975290,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1755538981513,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n-export default Home = () => {\n-    return <h1>Welcome Home !</h1>\n+export default County = () => {\n+    return <h1>Welcome County !</h1>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755538989927,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n-export default County = () => {\n-    return <h1>Welcome County !</h1>\n+export default Country = () => {\n+    return <h1>Welcome Country !</h1>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539159112,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,3 @@\n+export const Country = () => {\n+    return <h1>Welcome Country !</h1>\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755590699885,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n export const Country = () => {\n+\n+\n+    \n     return <h1>Welcome Country !</h1>\n-}\n-export default Country = () => {\n-    return <h1>Welcome Country !</h1>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755590706386,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,8 @@\n export const Country = () => {\n \n+    useEffect\n \n-    \n+\n+\n     return <h1>Welcome Country !</h1>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755590714172,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,10 @@\n export const Country = () => {\n \n-    useEffect\n+    useEffect(() => {\n \n+    },[])\n \n \n+\n     return <h1>Welcome Country !</h1>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755590732604,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,10 @@\n+import { useEffect } from \"react\"\n+\n export const Country = () => {\n \n     useEffect(() => {\n-\n+        \n     },[])\n \n \n \n"
+                },
+                {
+                    "date": 1755590737905,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,10 +1,10 @@\n-import { useEffect } from \"react\"\n+import { useEffect, useTransition } from \"react\"\n \n export const Country = () => {\n \n     useEffect(() => {\n-        \n+        useTransition()\n     },[])\n \n \n \n"
+                },
+                {
+                    "date": 1755590798137,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,9 @@\n \n export const Country = () => {\n \n     useEffect(() => {\n-        useTransition()\n+        const [isPending, startTrabsition] = useTransition()\n     },[])\n \n \n \n"
+                },
+                {
+                    "date": 1755590803274,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,9 @@\n \n export const Country = () => {\n \n     useEffect(() => {\n-        const [isPending, startTrabsition] = useTransition()\n+        const [isPending, startTransition] = useTransition()\n     },[])\n \n \n \n"
+                },
+                {
+                    "date": 1755590831765,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,10 +1,10 @@\n import { useEffect, useTransition } from \"react\"\n \n export const Country = () => {\n+    const [isPending, startTransition] = useTransition()\n \n     useEffect(() => {\n-        const [isPending, startTransition] = useTransition()\n     },[])\n \n \n \n"
+                },
+                {
+                    "date": 1755590839339,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,6 +7,7 @@\n     },[])\n \n \n \n+    if(isPending)\n     return <h1>Welcome Country !</h1>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755590847587,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,7 +7,7 @@\n     },[])\n \n \n \n-    if(isPending)\n+    if(isPending) return <h1>Loading...</h1>\n     return <h1>Welcome Country !</h1>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755590877855,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,8 +3,9 @@\n export const Country = () => {\n     const [isPending, startTransition] = useTransition()\n \n     useEffect(() => {\n+        getCountriesData()\n     },[])\n \n \n \n"
+                },
+                {
+                    "date": 1755590902088,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,11 +1,14 @@\n import { useEffect, useTransition } from \"react\"\n+import { getCountriesData } from \"../api/postApi\"\n \n export const Country = () => {\n     const [isPending, startTransition] = useTransition()\n \n     useEffect(() => {\n-        getCountriesData()\n+        // getCountriesData()\n+\n+        // u\n     },[])\n \n \n \n"
+                },
+                {
+                    "date": 1755590907370,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,10 @@\n \n     useEffect(() => {\n         // getCountriesData()\n \n-        // u\n+        // using fetch\n+        fetch\n     },[])\n \n \n \n"
+                },
+                {
+                    "date": 1755590928581,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,9 +7,9 @@\n     useEffect(() => {\n         // getCountriesData()\n \n         // using fetch\n-        fetch\n+        fetch(\"https://restcountries.com/v3.1\")\n     },[])\n \n \n \n"
+                },
+                {
+                    "date": 1755590935058,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,9 +7,9 @@\n     useEffect(() => {\n         // getCountriesData()\n \n         // using fetch\n-        fetch(\"https://restcountries.com/v3.1\")\n+        fetch(\"https://restcountries.com/v3.1/all?fields=name,population,region,capital,flags\")\n     },[])\n \n \n \n"
+                },
+                {
+                    "date": 1755590967453,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n \n export const Country = () => {\n     const [isPending, startTransition] = useTransition()\n \n-    useEffect(() => {\n+    useEffect(asyn() => {\n         // getCountriesData()\n \n         // using fetch\n         fetch(\"https://restcountries.com/v3.1/all?fields=name,population,region,capital,flags\")\n"
+                },
+                {
+                    "date": 1755590975486,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,13 +3,13 @@\n \n export const Country = () => {\n     const [isPending, startTransition] = useTransition()\n \n-    useEffect(asyn() => {\n+    useEffect(async () => {\n         // getCountriesData()\n \n         // using fetch\n-        fetch(\"https://restcountries.com/v3.1/all?fields=name,population,region,capital,flags\")\n+        await fetch(\"https://restcountries.com/v3.1/all?fields=name,population,region,capital,flags\")\n     },[])\n \n \n \n"
+                },
+                {
+                    "date": 1755590987261,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,9 +7,9 @@\n     useEffect(async () => {\n         // getCountriesData()\n \n         // using fetch\n-        await fetch(\"https://restcountries.com/v3.1/all?fields=name,population,region,capital,flags\")\n+        const res = await fetch(\"https://restcountries.com/v3.1/all?fields=name,population,region,capital,flags\")\n     },[])\n \n \n \n"
+                },
+                {
+                    "date": 1755590992492,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,8 +8,9 @@\n         // getCountriesData()\n \n         // using fetch\n         const res = await fetch(\"https://restcountries.com/v3.1/all?fields=name,population,region,capital,flags\")\n+        const \n     },[])\n \n \n \n"
+                },
+                {
+                    "date": 1755590999135,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,9 +8,9 @@\n         // getCountriesData()\n \n         // using fetch\n         const res = await fetch(\"https://restcountries.com/v3.1/all?fields=name,population,region,capital,flags\")\n-        const \n+        const data = res.json()\n     },[])\n \n \n \n"
+                },
+                {
+                    "date": 1755591006065,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,10 @@\n import { useEffect, useTransition } from \"react\"\n import { getCountriesData } from \"../api/postApi\"\n \n export const Country = () => {\n-    const [isPending, startTransition] = useTransition()\n+    const [isPending, startTransition] = useTransition()]\n+    const \n \n     useEffect(async () => {\n         // getCountriesData()\n \n"
+                },
+                {
+                    "date": 1755591017419,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,10 +1,10 @@\n-import { useEffect, useTransition } from \"react\"\n+import { useEffect, useState, useTransition } from \"react\"\n import { getCountriesData } from \"../api/postApi\"\n \n export const Country = () => {\n     const [isPending, startTransition] = useTransition()]\n-    const \n+    const [data, setData] = useState([])\n \n     useEffect(async () => {\n         // getCountriesData()\n \n"
+                },
+                {
+                    "date": 1755591022769,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,8 +10,9 @@\n \n         // using fetch\n         const res = await fetch(\"https://restcountries.com/v3.1/all?fields=name,population,region,capital,flags\")\n         const data = res.json()\n+        setData\n     },[])\n \n \n \n"
+                },
+                {
+                    "date": 1755591030850,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,14 +5,14 @@\n     const [isPending, startTransition] = useTransition()]\n     const [data, setData] = useState([])\n \n     useEffect(async () => {\n-        // getCountriesData()\n \n+\n         // using fetch\n         const res = await fetch(\"https://restcountries.com/v3.1/all?fields=name,population,region,capital,flags\")\n         const data = res.json()\n-        setData\n+        setData(data)\n     },[])\n \n \n \n"
+                },
+                {
+                    "date": 1755591037371,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,12 +4,10 @@\n export const Country = () => {\n     const [isPending, startTransition] = useTransition()]\n     const [data, setData] = useState([])\n \n+    // using fetch\n     useEffect(async () => {\n-\n-\n-        // using fetch\n         const res = await fetch(\"https://restcountries.com/v3.1/all?fields=name,population,region,capital,flags\")\n         const data = res.json()\n         setData(data)\n     },[])\n"
+                },
+                {
+                    "date": 1755591045653,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,16 +2,16 @@\n import { getCountriesData } from \"../api/postApi\"\n \n export const Country = () => {\n     const [isPending, startTransition] = useTransition()]\n-    const [data, setData] = useState([])\n+    // const [data, setData] = useState([])\n \n     // using fetch\n-    useEffect(async () => {\n-        const res = await fetch(\"https://restcountries.com/v3.1/all?fields=name,population,region,capital,flags\")\n-        const data = res.json()\n-        setData(data)\n-    },[])\n+    // useEffect(async () => {\n+    //     const res = await fetch(\"https://restcountries.com/v3.1/all?fields=name,population,region,capital,flags\")\n+    //     const data = res.json()\n+    //     setData(data)\n+    // },[])\n \n \n \n     if(isPending) return <h1>Loading...</h1>\n"
+                },
+                {
+                    "date": 1755591055044,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -11,9 +11,12 @@\n     //     const data = res.json()\n     //     setData(data)\n     // },[])\n \n+    // using react 19 axios\n+    \n \n \n+\n     if(isPending) return <h1>Loading...</h1>\n     return <h1>Welcome Country !</h1>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755591061467,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,11 +12,14 @@\n     //     setData(data)\n     // },[])\n \n     // using react 19 axios\n-    \n \n+    useEffect(() => {\n+        \n+    })\n \n \n+\n     if(isPending) return <h1>Loading...</h1>\n     return <h1>Welcome Country !</h1>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755591066598,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,10 +14,10 @@\n \n     // using react 19 axios\n \n     useEffect(() => {\n-        \n-    })\n+        const \n+    },[])\n \n \n \n     if(isPending) return <h1>Loading...</h1>\n"
+                },
+                {
+                    "date": 1755591073296,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,9 +14,9 @@\n \n     // using react 19 axios\n \n     useEffect(() => {\n-        const \n+        const res = \n     },[])\n \n \n \n"
+                },
+                {
+                    "date": 1755591086790,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,9 +14,10 @@\n \n     // using react 19 axios\n \n     useEffect(() => {\n-        const res = \n+        const res = getCountriesData()\n+        \n     },[])\n \n \n \n"
+                },
+                {
+                    "date": 1755591119118,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,10 +14,12 @@\n \n     // using react 19 axios\n \n     useEffect(() => {\n-        const res = getCountriesData()\n-        \n+        startTransition(() => {\n+            \n+        })\n+\n     },[])\n \n \n \n"
+                },
+                {
+                    "date": 1755591129633,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -15,9 +15,9 @@\n     // using react 19 axios\n \n     useEffect(() => {\n         startTransition(() => {\n-            \n+            getCountriesData()\n         })\n \n     },[])\n \n"
+                },
+                {
+                    "date": 1755591173680,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import { useEffect, useState, useTransition } from \"react\"\n+import { useEffect, useEffect, useState, useTransition } from \"react\"\n import { getCountriesData } from \"../api/postApi\"\n \n export const Country = () => {\n     const [isPending, startTransition] = useTransition()]\n@@ -18,9 +18,9 @@\n         startTransition(() => {\n             getCountriesData()\n         })\n \n-    },[])\n+    },[]);\n \n \n \n     if(isPending) return <h1>Loading...</h1>\n"
+                },
+                {
+                    "date": 1755591194217,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n-import { useEffect, useEffect, useState, useTransition } from \"react\"\n+import { useEffect, useState, useTransition } from \"react\"\n import { getCountriesData } from \"../api/postApi\"\n \n export const Country = () => {\n-    const [isPending, startTransition] = useTransition()]\n+    const [isPending, startTransition] = useTransition()\n     // const [data, setData] = useState([])\n \n     // using fetch\n     // useEffect(async () => {\n"
+                },
+                {
+                    "date": 1755591242389,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,9 +14,9 @@\n \n     // using react 19 axios\n \n     useEffect(() => {\n-        startTransition(() => {\n+        startTransition(async () => {\n             getCountriesData()\n         })\n \n     },[]);\n"
+                },
+                {
+                    "date": 1755591251740,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -15,9 +15,10 @@\n     // using react 19 axios\n \n     useEffect(() => {\n         startTransition(async () => {\n-            getCountriesData()\n+            const res = await getCountriesData()\n+            log\n         })\n \n     },[]);\n \n"
+                },
+                {
+                    "date": 1755592057583,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,9 @@\n import { getCountriesData } from \"../api/postApi\"\n \n export const Country = () => {\n     const [isPending, startTransition] = useTransition()\n+    const [country, setCountry] = useState([])\n     // const [data, setData] = useState([])\n \n     // using fetch\n     // useEffect(async () => {\n@@ -16,9 +17,10 @@\n \n     useEffect(() => {\n         startTransition(async () => {\n             const res = await getCountriesData()\n-            log\n+            console.log(res);\n+            \n         })\n \n     },[]);\n \n"
+                },
+                {
+                    "date": 1755592067219,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -18,8 +18,9 @@\n     useEffect(() => {\n         startTransition(async () => {\n             const res = await getCountriesData()\n             console.log(res);\n+            setCountry(res.data)\n             \n         })\n \n     },[]);\n"
+                },
+                {
+                    "date": 1755592220415,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,7 @@\n import { useEffect, useState, useTransition } from \"react\"\n import { getCountriesData } from \"../api/postApi\"\n+import { Loader } from \"../components/UI/Loader\"\n \n export const Country = () => {\n     const [isPending, startTransition] = useTransition()\n     const [country, setCountry] = useState([])\n@@ -26,7 +27,7 @@\n     },[]);\n \n \n \n-    if(isPending) return <h1>Loading...</h1>\n+    if(isPending) return <Loader />\n     return <h1>Welcome Country !</h1>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592238069,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -28,6 +28,6 @@\n \n \n \n     if(isPending) return <Loader />\n-    return <h1>Welcome Country !</h1>\n+    return <section\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592248391,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -28,6 +28,6 @@\n \n \n \n     if(isPending) return <Loader />\n-    return <section\n+    return <section className=\"coutnry\"></section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592254958,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -28,6 +28,6 @@\n \n \n \n     if(isPending) return <Loader />\n-    return <section className=\"coutnry\"></section>\n+    return <section className=\"country-section\"></section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592262988,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,37 @@\n+import { useEffect, useState, useTransition } from \"react\"\n+import { getCountriesData } from \"../api/postApi\"\n+import { Loader } from \"../components/UI/Loader\"\n+\n+export const Country = () => {\n+    const [isPending, startTransition] = useTransition()\n+    const [country, setCountry] = useState([])\n+    // const [data, setData] = useState([])\n+\n+    // using fetch\n+    // useEffect(async () => {\n+    //     const res = await fetch(\"https://restcountries.com/v3.1/all?fields=name,population,region,capital,flags\")\n+    //     const data = res.json()\n+    //     setData(data)\n+    // },[])\n+\n+    // using react 19 axios\n+\n+    useEffect(() => {\n+        startTransition(async () => {\n+            const res = await getCountriesData()\n+            console.log(res);\n+            setCountry(res.data)\n+            \n+        })\n+\n+    },[]);\n+\n+\n+\n+    if(isPending) return <Loader />\n+    return <section className=\"country-section\">\n+        <ul>\n+            \n+        </ul>\n+    </section>\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592269983,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -29,42 +29,9 @@\n \n \n     if(isPending) return <Loader />\n     return <section className=\"country-section\">\n-        <ul>\n-            \n+        <ul className=\"\">\n+\n         </ul>\n     </section>\n-}\n-import { useEffect, useState, useTransition } from \"react\"\n-import { getCountriesData } from \"../api/postApi\"\n-import { Loader } from \"../components/UI/Loader\"\n-\n-export const Country = () => {\n-    const [isPending, startTransition] = useTransition()\n-    const [country, setCountry] = useState([])\n-    // const [data, setData] = useState([])\n-\n-    // using fetch\n-    // useEffect(async () => {\n-    //     const res = await fetch(\"https://restcountries.com/v3.1/all?fields=name,population,region,capital,flags\")\n-    //     const data = res.json()\n-    //     setData(data)\n-    // },[])\n-\n-    // using react 19 axios\n-\n-    useEffect(() => {\n-        startTransition(async () => {\n-            const res = await getCountriesData()\n-            console.log(res);\n-            setCountry(res.data)\n-            \n-        })\n-\n-    },[]);\n-\n-\n-\n-    if(isPending) return <Loader />\n-    return <section className=\"country-section\"></section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592323607,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -29,9 +29,9 @@\n \n \n     if(isPending) return <Loader />\n     return <section className=\"country-section\">\n-        <ul className=\"\">\n+        <ul className=\"grid grid-four-cols\">\n \n         </ul>\n     </section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592331202,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -30,8 +30,8 @@\n \n     if(isPending) return <Loader />\n     return <section className=\"country-section\">\n         <ul className=\"grid grid-four-cols\">\n-\n+            <li></li>\n         </ul>\n     </section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592339596,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -30,8 +30,8 @@\n \n     if(isPending) return <Loader />\n     return <section className=\"country-section\">\n         <ul className=\"grid grid-four-cols\">\n-            <li></li>\n+            {cou}\n         </ul>\n     </section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592354891,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n import { Loader } from \"../components/UI/Loader\"\n \n export const Country = () => {\n     const [isPending, startTransition] = useTransition()\n-    const [country, setCountry] = useState([])\n+    const [countris, setCountry] = useState([])\n     // const [data, setData] = useState([])\n \n     // using fetch\n     // useEffect(async () => {\n@@ -30,8 +30,8 @@\n \n     if(isPending) return <Loader />\n     return <section className=\"country-section\">\n         <ul className=\"grid grid-four-cols\">\n-            {cou}\n+            {countries}\n         </ul>\n     </section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592361442,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n import { Loader } from \"../components/UI/Loader\"\n \n export const Country = () => {\n     const [isPending, startTransition] = useTransition()\n-    const [countris, setCountry] = useState([])\n+    const [countries, setcountries] = useState([])\n     // const [data, setData] = useState([])\n \n     // using fetch\n     // useEffect(async () => {\n"
+                },
+                {
+                    "date": 1755592368939,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n import { Loader } from \"../components/UI/Loader\"\n \n export const Country = () => {\n     const [isPending, startTransition] = useTransition()\n-    const [countries, setcountries] = useState([])\n+    const [countries, setCountries] = useState([])\n     // const [data, setData] = useState([])\n \n     // using fetch\n     // useEffect(async () => {\n@@ -19,9 +19,9 @@\n     useEffect(() => {\n         startTransition(async () => {\n             const res = await getCountriesData()\n             console.log(res);\n-            setCountry(res.data)\n+            setCountries(res.data)\n             \n         })\n \n     },[]);\n"
+                },
+                {
+                    "date": 1755592383660,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -30,8 +30,8 @@\n \n     if(isPending) return <Loader />\n     return <section className=\"country-section\">\n         <ul className=\"grid grid-four-cols\">\n-            {countries}\n+            {countries.map((cou))}\n         </ul>\n     </section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592392519,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -30,8 +30,12 @@\n \n     if(isPending) return <Loader />\n     return <section className=\"country-section\">\n         <ul className=\"grid grid-four-cols\">\n-            {countries.map((cou))}\n+            {countries.map((country) => {\n+                return (\n+                    \n+                )\n+            })}\n         </ul>\n     </section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592426801,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -30,9 +30,9 @@\n \n     if(isPending) return <Loader />\n     return <section className=\"country-section\">\n         <ul className=\"grid grid-four-cols\">\n-            {countries.map((country) => {\n+            {countries.map((curCountry) => {\n                 return (\n                     \n                 )\n             })}\n"
+                },
+                {
+                    "date": 1755592433069,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -32,9 +32,9 @@\n     return <section className=\"country-section\">\n         <ul className=\"grid grid-four-cols\">\n             {countries.map((curCountry) => {\n                 return (\n-                    \n+                    <Country\n                 )\n             })}\n         </ul>\n     </section>\n"
+                },
+                {
+                    "date": 1755592441611,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -32,9 +32,9 @@\n     return <section className=\"country-section\">\n         <ul className=\"grid grid-four-cols\">\n             {countries.map((curCountry) => {\n                 return (\n-                    <Country\n+                    <CountryCard  />\n                 )\n             })}\n         </ul>\n     </section>\n"
+                },
+                {
+                    "date": 1755592455565,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -32,9 +32,9 @@\n     return <section className=\"country-section\">\n         <ul className=\"grid grid-four-cols\">\n             {countries.map((curCountry) => {\n                 return (\n-                    <CountryCard  />\n+                    <CountryCard country = {} />\n                 )\n             })}\n         </ul>\n     </section>\n"
+                },
+                {
+                    "date": 1755592590557,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -32,9 +32,9 @@\n     return <section className=\"country-section\">\n         <ul className=\"grid grid-four-cols\">\n             {countries.map((curCountry) => {\n                 return (\n-                    <CountryCard country = {} />\n+                    <CountryCard country = {curCountry} jke />\n                 )\n             })}\n         </ul>\n     </section>\n"
+                },
+                {
+                    "date": 1755592597093,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -32,10 +32,9 @@\n     return <section className=\"country-section\">\n         <ul className=\"grid grid-four-cols\">\n             {countries.map((curCountry, index) => {\n                 return (\n-                    <CountryCard country = {curCountry} key\n-                     />\n+                    <CountryCard country = {curCountry} key />\n                 )\n             })}\n         </ul>\n     </section>\n"
+                },
+                {
+                    "date": 1755593651928,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,44 @@\n+import { useEffect, useState, useTransition } from \"react\"\n+import { getCountriesData } from \"../api/postApi\"\n+import { Loader } from \"../components/UI/Loader\"\n+import { CountryCard } from \"../components/Layout/CountryCard\";\n+\n+export const Country = () => {\n+    const [isPending, startTransition] = useTransition()\n+    const [countries, setCountries] = useState([])\n+    // const [data, setData] = useState([])\n+\n+    // using fetch\n+    // useEffect(async () => {\n+    //     const res = await fetch(\"https://restcountries.com/v3.1/all?fields=name,population,region,capital,flags\")\n+    //     const data = res.json()\n+    //     setData(data)\n+    // },[])\n+\n+    // using react 19 axios\n+\n+    useEffect(() => {\n+        startTransition(async () => {\n+            const res = await getCountriesData()\n+            console.log(res);\n+            setCountries(res.data)\n+            \n+        })\n+\n+    },[]);\n+\n+\n+\n+    if(isPending) return <Loader />\n+    return ( <section className=\"country-section\">\n+        <ul className=\"grid grid-four-cols\">\n+            {countries.map((curCountry, index) => {\n+                return (\n+                    \n+                    <CountryCard key={index} country={curCountry} />\n+                )\n+            })}\n+        </ul>\n+    </section>\n+    )\n+}\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1755538975290,
+            "name": "Commit-0",
+            "content": "export default Home = () => {\n    return <h1>Welcome Home !</h1>\n}"
+        }
+    ]
+}

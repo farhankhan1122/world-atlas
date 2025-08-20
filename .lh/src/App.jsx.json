@@ -1,0 +1,190 @@
+{
+    "sourceFile": "src/App.jsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 43,
+            "patches": [
+                {
+                    "date": 1755538796726,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1755539005427,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,1 @@\n+export default \n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539017293,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,3 @@\n-export default \n\\ No newline at end of file\n+export default App = () => {\n+  return <h1></h1>\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539166709,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n-export default App = () => {\n-  return <h1></h1>\n+export const App = () => {\n+  return <h1>App</h1>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539212514,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n-export const App = () => {\n+export default const App = () => {\n   return <h1>App</h1>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539218650,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n-export default const App = () => {\n+export const App = () => {\n   return <h1>App</h1>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539227400,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,5 @@\n export const App = () => {\n   return <h1>App</h1>\n-}\n\\ No newline at end of file\n+}\n+\n+export default App;\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539233425,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-export const App = () => {\n+const App = () => {\n   return <h1>App</h1>\n }\n \n export default App;\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755540030886,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,6 @@\n+import \n+\n const App = () => {\n   return <h1>App</h1>\n }\n \n"
+                },
+                {
+                    "date": 1755540043543,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import \n+import '../'\n \n const App = () => {\n   return <h1>App</h1>\n }\n"
+                },
+                {
+                    "date": 1755540053584,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import '../'\n+import './'\n \n const App = () => {\n   return <h1>App</h1>\n }\n"
+                },
+                {
+                    "date": 1755540085077,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import './'\n+import '././'\n \n const App = () => {\n   return <h1>App</h1>\n }\n"
+                },
+                {
+                    "date": 1755540090408,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import '././'\n+import './../'\n \n const App = () => {\n   return <h1>App</h1>\n }\n"
+                },
+                {
+                    "date": 1755540099498,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import './../'\n+import './../src'\n \n const App = () => {\n   return <h1>App</h1>\n }\n"
+                },
+                {
+                    "date": 1755540131877,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import './../src'\n+import './'\n \n const App = () => {\n   return <h1>App</h1>\n }\n"
+                },
+                {
+                    "date": 1755540141451,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import './'\n+import '../'\n \n const App = () => {\n   return <h1>App</h1>\n }\n"
+                },
+                {
+                    "date": 1755540163455,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import '../'\n+import '../src/App.css'\n \n const App = () => {\n   return <h1>App</h1>\n }\n"
+                },
+                {
+                    "date": 1755540181257,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n-import '../src/App.css'\n \n+\n const App = () => {\n   return <h1>App</h1>\n }\n \n"
+                },
+                {
+                    "date": 1755540193963,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n \n-\n+import ''\n const App = () => {\n   return <h1>App</h1>\n }\n \n"
+                },
+                {
+                    "date": 1755540208794,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n \n-import ''\n+import '../'\n const App = () => {\n   return <h1>App</h1>\n }\n \n"
+                },
+                {
+                    "date": 1755540217987,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n \n-import '../'\n+import '../src'\n const App = () => {\n   return <h1>App</h1>\n }\n \n"
+                },
+                {
+                    "date": 1755540231376,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n \n-import '../src'\n+import '../src/'\n const App = () => {\n   return <h1>App</h1>\n }\n \n"
+                },
+                {
+                    "date": 1755540240668,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n \n-import '../src/'\n+import '../src/A'\n const App = () => {\n   return <h1>App</h1>\n }\n \n"
+                },
+                {
+                    "date": 1755540263434,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,9 @@\n \n-import '../src/A'\n+import '../src/App.css'\n+\n+\n+\n const App = () => {\n   return <h1>App</h1>\n }\n \n"
+                },
+                {
+                    "date": 1755540280889,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n \n-import '../src/App.css'\n+import \"\"\n \n \n \n const App = () => {\n"
+                },
+                {
+                    "date": 1755540292258,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n \n-import \"\"\n+import \"../\"\n \n \n \n const App = () => {\n"
+                },
+                {
+                    "date": 1755540302098,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n \n-import \"../\"\n+import \"../src/assets\"\n \n \n \n const App = () => {\n"
+                },
+                {
+                    "date": 1755540328824,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n \n-import \"../src/assets\"\n+import \"./App\"\n \n \n \n const App = () => {\n"
+                },
+                {
+                    "date": 1755540381116,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n \n-import \"./App\"\n+import \"./App.css\";\n \n \n \n const App = () => {\n"
+                },
+                {
+                    "date": 1755540452874,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n \n-import \"./App.css\";\n+import \"App.css\";\n \n \n \n const App = () => {\n"
+                },
+                {
+                    "date": 1755540459186,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n \n-import \"App.css\";\n+import \"App.css\" f;\n \n \n \n const App = () => {\n"
+                },
+                {
+                    "date": 1755540464989,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n \n-import \"App.css\" f;\n+import \"App.css\" from A;\n \n \n \n const App = () => {\n"
+                },
+                {
+                    "date": 1755540483211,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n \n-import \"App.css\" from A;\n+import \"./App.css\" from ;\n \n \n \n const App = () => {\n"
+                },
+                {
+                    "date": 1755540492177,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n \n-import \"./App.css\" from ;\n+import \"./App.css\" ;\n \n \n \n const App = () => {\n"
+                },
+                {
+                    "date": 1755540590636,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n \n-import \"./App.css\" ;\n+import \"./App.css\";\n \n \n \n const App = () => {\n"
+                },
+                {
+                    "date": 1755540601536,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n \n-import \"./App.css\";\n+import \"./\";\n \n \n \n const App = () => {\n"
+                },
+                {
+                    "date": 1755540733393,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n \n-import \"./\";\n \n \n \n+\n const App = () => {\n   return <h1>App</h1>\n }\n \n"
+                },
+                {
+                    "date": 1755540752701,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,6 @@\n+import \n \n-\n-\n-\n-\n const App = () => {\n   return <h1>App</h1>\n }\n \n"
+                },
+                {
+                    "date": 1755540760630,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import \n+import \"./App.css\"\n \n const App = () => {\n   return <h1>App</h1>\n }\n"
+                },
+                {
+                    "date": 1755540831640,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,8 @@\n-import \"./App.css\"\n+import \"./App.css\";\n \n+\n+\n const App = () => {\n   return <h1>App</h1>\n }\n \n"
+                },
+                {
+                    "date": 1755540838828,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,9 @@\n+import { createBrowserRouter } from \"react-router-dom\";\n import \"./App.css\";\n \n+const router = createBrowserRouter\n \n-\n const App = () => {\n   return <h1>App</h1>\n }\n \n"
+                },
+                {
+                    "date": 1755540847508,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,12 @@\n import { createBrowserRouter } from \"react-router-dom\";\n import \"./App.css\";\n \n-const router = createBrowserRouter\n+const router = createBrowserRouter([\n+  {\n+    path: ''\n+  }\n+])\n \n const App = () => {\n   return <h1>App</h1>\n }\n"
+                },
+                {
+                    "date": 1755540855176,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n \n const router = createBrowserRouter([\n   {\n     path: '/',\n-    element: \n+    element: <Home\n   }\n ])\n \n const App = () => {\n"
+                },
+                {
+                    "date": 1755540880471,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,9 +7,10 @@\n     path: '/',\n     element: <Home />\n   },\n   {\n-    path: 'contact'\n+    path: 'contact',\n+    element: <Contact\n   }\n ])\n \n const App = () => {\n"
+                }
+            ],
+            "date": 1755538796726,
+            "name": "Commit-0",
+            "content": ""
+        }
+    ]
+}

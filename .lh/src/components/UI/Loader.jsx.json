@@ -1,0 +1,38 @@
+{
+    "sourceFile": "src/components/UI/Loader.jsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 5,
+            "patches": [
+                {
+                    "date": 1755592120169,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1755592130188,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,3 @@\n-export const Loader = () =\n\\ No newline at end of file\n+export const Loader = () => {\n+    return <h1>Loader</h1>\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592140736,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n export const Loader = () => {\n-    return <h1>Loader</h1>\n+    return <div></div>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755596845608,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,9 @@\n-export const Loader = () => {\n-    return <div></div>\n+import \"../../App.css\";\n+\n+export function Loader() {\n+  return (\n+    <div className=\"container loader-section\">\n+      <div className=\"loader\"></div>;\n+    </div>\n+  );\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755596851762,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,63 @@\n-import \"../../App.css\";\n+export const SearchFilter = ({\n+  search,\n+  setSearch,\n+  filter,\n+  setFilter,\n+  countries,\n+  setCountries,\n+}) => {\n\\ No newline at end of file\n+  const handleInputChange = (event) => {\n+    event.preventDefault();\n+    setSearch(event.target.value);\n+  };\n \n-export function Loader() {\n+  const handleSelectChange = (event) => {\n+    event.preventDefault();\n+    setFilter(event.target.value);\n+  };\n+\n+  const sortCountries = (value) => {\n+    const sortCountry = [...countries].sort((a, b) => {\n+      return value === \"asc\"\n+        ? a.name.common.localeCompare(b.name.common)\n+        : b.name.common.localeCompare(a.name.common);\n+    });\n+    setCountries(sortCountry);\n+  };\n+\n   return (\n-    <div className=\"container loader-section\">\n-      <div className=\"loader\"></div>;\n-    </div>\n+    <section className=\"section-searchFilter container\">\n+      <div>\n+        <input\n+          type=\"text\"\n+          placeholder=\"search\"\n+          value={search}\n+          onChange={handleInputChange}\n+        />\n+      </div>\n+\n+      <div>\n+        <button onClick={() => sortCountries(\"asc\")}>Asc</button>\n+      </div>\n+\n+      <div>\n+        <button onClick={() => sortCountries(\"des\")}>Desc</button>\n+      </div>\n+\n+      <div>\n+        <select\n+          className=\"select-section\"\n+          value={filter}\n+          onChange={handleSelectChange}\n+        >\n+          <option value=\"all\">All</option>\n+          <option value=\"Africa\">Africa</option>\n+          <option value=\"Americas\">Americas</option>\n+          <option value=\"Asia\">Asia</option>\n+          <option value=\"Europe\">Europe</option>\n+          <option value=\"Oceania\">Oceania</option>\n+        </select>\n+      </div>\n+    </section>\n   );\n-}\n+};\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755596866306,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,63 +1,9 @@\n-export const SearchFilter = ({\n-  search,\n-  setSearch,\n-  filter,\n-  setFilter,\n-  countries,\n-  setCountries,\n-}) => {\n-  const handleInputChange = (event) => {\n-    event.preventDefault();\n-    setSearch(event.target.value);\n-  };\n+import \"../../App.css\";\n \n-  const handleSelectChange = (event) => {\n-    event.preventDefault();\n-    setFilter(event.target.value);\n-  };\n-\n-  const sortCountries = (value) => {\n-    const sortCountry = [...countries].sort((a, b) => {\n-      return value === \"asc\"\n-        ? a.name.common.localeCompare(b.name.common)\n-        : b.name.common.localeCompare(a.name.common);\n-    });\n-    setCountries(sortCountry);\n-  };\n-\n+export function Loader() {\n   return (\n-    <section className=\"section-searchFilter container\">\n-      <div>\n-        <input\n-          type=\"text\"\n-          placeholder=\"search\"\n-          value={search}\n-          onChange={handleInputChange}\n-        />\n-      </div>\n-\n-      <div>\n-        <button onClick={() => sortCountries(\"asc\")}>Asc</button>\n-      </div>\n-\n-      <div>\n-        <button onClick={() => sortCountries(\"des\")}>Desc</button>\n-      </div>\n-\n-      <div>\n-        <select\n-          className=\"select-section\"\n-          value={filter}\n-          onChange={handleSelectChange}\n-        >\n-          <option value=\"all\">All</option>\n-          <option value=\"Africa\">Africa</option>\n-          <option value=\"Americas\">Americas</option>\n-          <option value=\"Asia\">Asia</option>\n-          <option value=\"Europe\">Europe</option>\n-          <option value=\"Oceania\">Oceania</option>\n-        </select>\n-      </div>\n-    </section>\n\\ No newline at end of file\n+    <div className=\"container loader-section\">\n+      <div className=\"loader\"></div>;\n+    </div>\n   );\n-};\n+}\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1755592120169,
+            "name": "Commit-0",
+            "content": "export const Loader = () ="
+        }
+    ]
+}

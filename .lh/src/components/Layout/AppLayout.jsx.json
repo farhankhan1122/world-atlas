@@ -1,0 +1,122 @@
+{
+    "sourceFile": "src/components/Layout/AppLayout.jsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 26,
+            "patches": [
+                {
+                    "date": 1755541373330,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1755541384954,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,3 @@\n-export const \n\\ No newline at end of file\n+export const AppLayout = () => {\n+    return <h1></h1>\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755541396034,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,4 @@\n export const AppLayout = () => {\n-    return <h1></h1>\n+    return <>\n+    </>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755541404512,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,5 @@\n export const AppLayout = () => {\n     return <>\n+    <Header\n     </>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755541411606,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,6 @@\n export const AppLayout = () => {\n     return <>\n-    <Header\n+    <Header />\n+    <Footer />\n     </>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755541417991,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,9 @@\n+import { Outlet } from \"react-router-dom\"\n+\n export const AppLayout = () => {\n     return <>\n     <Header />\n+    <Outlet />\n     <Footer />\n     </>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755541477360,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,7 +3,7 @@\n export const AppLayout = () => {\n     return <>\n     <Header />\n     <Outlet />\n-    <Footer />\n+    {/* <Footer /> */}\n     </>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755541596697,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,7 +3,7 @@\n export const AppLayout = () => {\n     return <>\n     <Header />\n     <Outlet />\n-    {/* <Footer /> */}\n+    <Footer />\n     </>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755595988912,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,13 @@\n-import { Outlet } from \"react-router-dom\"\n+import { Outlet } from \"react-router-dom\";\n+import { Footers } from \"../UI/Footer\";\n+import { Headers } from \"../UI/Headers\";\n \n export const AppLayout = () => {\n-    return <>\n-    <Header />\n-    <Outlet />\n\\ No newline at end of file\n-    <Footer />\n+  return (\n+    <>\n+      <Headers />\n+      <Outlet />\n+      <Footers />\n     </>\n-}\n+  );\n+};\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755596018942,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,6 @@\n-import { Outlet } from \"react-router-dom\";\n-import { Footers } from \"../UI/Footer\";\n-import { Headers } from \"../UI/Headers\";\n \n+\n export const AppLayout = () => {\n   return (\n     <>\n       <Headers />\n"
+                },
+                {
+                    "date": 1755596024993,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,9 @@\n \n export const AppLayout = () => {\n   return (\n     <>\n-      <Headers />\n+      <Header />\n       <Outlet />\n       <Footers />\n     </>\n   );\n"
+                },
+                {
+                    "date": 1755596061656,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,10 +1,12 @@\n+import { Outlet } from \"react-router-dom\";\n+import { Footers } from \"../UI/Footer\";\n+import { Header } from \"../UI/Headers\";\n \n-\n export const AppLayout = () => {\n   return (\n     <>\n-      <Header />\n+      <Headers />\n       <Outlet />\n       <Footers />\n     </>\n   );\n"
+                },
+                {
+                    "date": 1755596068121,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,13 +1,13 @@\n import { Outlet } from \"react-router-dom\";\n-import { Footers } from \"../UI/Footer\";\n+import { Footer } from \"../UI/Footer\";\n import { Header } from \"../UI/Headers\";\n \n export const AppLayout = () => {\n   return (\n     <>\n-      <Headers />\n+      <Header />\n       <Outlet />\n-      <Footers />\n+      <Footer />\n     </>\n   );\n };\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755596078505,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,13 +1,11 @@\n-import { Outlet } from \"react-router-dom\";\n-import { Footer } from \"../UI/Footer\";\n-import { Header } from \"../UI/Headers\";\n+import { Outlet } from \"react-router-dom\"\n+import { Header } from \"../UI/Header\"\n+import { Footer } from \"../UI/Footer\"\n \n export const AppLayout = () => {\n-  return (\n-    <>\n-      <Header />\n-      <Outlet />\n-      <Footer />\n\\ No newline at end of file\n+    return <>\n+    <Header />\n+    <Outlet />\n+    <Footer />\n     </>\n-  );\n-};\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755596790937,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,13 @@\n+import { Outlet } from \"react-router-dom\";\n+import { Footers } from \"../UI/Footer\";\n+import { Headers } from \"../UI/Headers\";\n+\n+export const AppLayout = () => {\n+  return (\n+    <>\n+      <Headers />\n+      <Outlet />\n+      <Footers />\n+    </>\n+  );\n+};\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755597086348,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,6 @@\n import { Outlet } from \"react-router-dom\";\n import { Footers } from \"../UI/Footer\";\n-import { Headers } from \"../UI/Headers\";\n \n export const AppLayout = () => {\n   return (\n     <>\n@@ -9,16 +8,5 @@\n       <Outlet />\n       <Footers />\n     </>\n   );\n-};\n-import { Outlet } from \"react-router-dom\"\n-import { Header } from \"../UI/Header\"\n-import { Footer } from \"../UI/Footer\"\n-\n-export const AppLayout = () => {\n-    return <>\n-    <Header />\n-    <Outlet />\n-    <Footer />\n-    </>\n-}\n\\ No newline at end of file\n+};\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755597100630,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,7 @@\n import { Outlet } from \"react-router-dom\";\n import { Footers } from \"../UI/Footer\";\n+import { Headers } from \"../UI/Headers\";\n \n export const AppLayout = () => {\n   return (\n     <>\n"
+                },
+                {
+                    "date": 1755597162367,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,9 +4,9 @@\n \n export const AppLayout = () => {\n   return (\n     <>\n-      <Headers />\n+      <Header />\n       <Outlet />\n       <Footers />\n     </>\n   );\n"
+                },
+                {
+                    "date": 1755597170408,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,6 @@\n import { Outlet } from \"react-router-dom\";\n import { Footers } from \"../UI/Footer\";\n-import { Headers } from \"../UI/Headers\";\n \n export const AppLayout = () => {\n   return (\n     <>\n"
+                },
+                {
+                    "date": 1755597177723,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,11 +1,10 @@\n import { Outlet } from \"react-router-dom\";\n-import { Footers } from \"../UI/Footer\";\n \n export const AppLayout = () => {\n   return (\n     <>\n-      <Header />\n+      <He />\n       <Outlet />\n       <Footers />\n     </>\n   );\n"
+                },
+                {
+                    "date": 1755597183697,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,9 @@\n \n export const AppLayout = () => {\n   return (\n     <>\n-      <He />\n+      <Header />\n       <Outlet />\n       <Footers />\n     </>\n   );\n"
+                },
+                {
+                    "date": 1755597192350,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,10 +1,11 @@\n import { Outlet } from \"react-router-dom\";\n+import {  }\n \n export const AppLayout = () => {\n   return (\n     <>\n-      <Header />\n+      <Headers />\n       <Outlet />\n       <Footers />\n     </>\n   );\n"
+                },
+                {
+                    "date": 1755597199428,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import { Outlet } from \"react-router-dom\";\n-import {  }\n+import { Header } from \"./\"\n \n export const AppLayout = () => {\n   return (\n     <>\n"
+                },
+                {
+                    "date": 1755597204638,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import { Outlet } from \"react-router-dom\";\n-import { Header } from \"./\"\n+import { Header } from \"../UI/\"\n \n export const AppLayout = () => {\n   return (\n     <>\n"
+                },
+                {
+                    "date": 1755597212129,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,12 +1,12 @@\n import { Outlet } from \"react-router-dom\";\n-import { Header } from \"../UI/\"\n+import { Header } from \"../UI/Header\"\n \n export const AppLayout = () => {\n   return (\n     <>\n-      <Headers />\n+      <Header />\n       <Outlet />\n-      <Footers />\n+      <Footer />\n     </>\n   );\n };\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755597220010,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,7 @@\n import { Outlet } from \"react-router-dom\";\n import { Header } from \"../UI/Header\"\n+import { Footer } from \"../UI/Header\"\n \n export const AppLayout = () => {\n   return (\n     <>\n"
+                },
+                {
+                    "date": 1755597229610,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import { Outlet } from \"react-router-dom\";\n import { Header } from \"../UI/Header\"\n-import { Footer } from \"../UI/Header\"\n+import { Footer } from \"../\"\n \n export const AppLayout = () => {\n   return (\n     <>\n"
+                }
+            ],
+            "date": 1755541373330,
+            "name": "Commit-0",
+            "content": "export const "
+        }
+    ]
+}

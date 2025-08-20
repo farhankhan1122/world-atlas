@@ -1,0 +1,50 @@
+{
+    "sourceFile": "src/components/UI/HeroSection.jsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 8,
+            "patches": [
+                {
+                    "date": 1755579270148,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1755579278272,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,1 @@\n-co\n\\ No newline at end of file\n+const HeroSection\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579287022,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,3 @@\n-const HeroSection\n\\ No newline at end of file\n+const HeroSection = () => {\n+    return\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579310470,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,19 @@\n const HeroSection = () => {\n-    return\n+    return  <main className=\"hero-section main\"> \n+        <div className=\"container grid grid-two-cols\">\n+            <div className=\"hero-content\">\n+                <h1 className=\"heading-xl\">Explore the World, One Country at a time !</h1>\n+                <p className=\"paragragh\">\n+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt praesentium inventore voluptatum distinctio nulla enim, similique atque dolores veritatis saepe! Amet quaerat veniam et quibusdam voluptatum consectetur blanditiis perspiciatis nulla?\n+                    Ducimus, possimus quos. Accusantium distinctio atque incidunt nihil maxime, temporibus, vitae quae rem nisi minima facere tempore, molestiae harum voluptate dolore doloremque. Ullam tempora a numquam dolorum? Ut, dolor doloribus.\n+                </p>\n+                <button className=\"btn btn-darken btn-inline bg-white-box\">\n+                    Start Exploring <FaLongArrowAltRight />\n+                </button>\n+            </div>\n+            <div className=\"hero-image\">\n+                <img src=\"/images/world-travel.jpg\" alt=\"flags\" className=\"banner-image\" />\n+            </div>\n+        </div>\n+    </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579316389,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-const HeroSection = () => {\n+export const HeroSection = () => {\n     return  <main className=\"hero-section main\"> \n         <div className=\"container grid grid-two-cols\">\n             <div className=\"hero-content\">\n                 <h1 className=\"heading-xl\">Explore the World, One Country at a time !</h1>\n"
+                },
+                {
+                    "date": 1755579372622,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,6 @@\n+\n+\n export const HeroSection = () => {\n     return  <main className=\"hero-section main\"> \n         <div className=\"container grid grid-two-cols\">\n             <div className=\"hero-content\">\n"
+                },
+                {
+                    "date": 1755590104195,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n+import { FaLongArrowAltRight } from \"react-icons/fa\";\n \n-\n export const HeroSection = () => {\n     return  <main className=\"hero-section main\"> \n         <div className=\"container grid grid-two-cols\">\n             <div className=\"hero-content\">\n@@ -13,9 +13,9 @@\n                     Start Exploring <FaLongArrowAltRight />\n                 </button>\n             </div>\n             <div className=\"hero-image\">\n-                <img src=\"/images/world-travel.jpg\" alt=\"flags\" className=\"banner-image\" />\n+                <img src=\"/images/world.jpg\" alt=\"flags\" className=\"banner-image\" />\n             </div>\n         </div>\n     </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755590148676,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n export const HeroSection = () => {\n     return  <main className=\"hero-section main\"> \n         <div className=\"container grid grid-two-cols\">\n             <div className=\"hero-content\">\n-                <h1 className=\"heading-xl\">Explore the World, One Country at a time !</h1>\n+                <h1 className=\"heading-xl\">Explore the World, One Country at a Time.</h1>\n                 <p className=\"paragragh\">\n                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt praesentium inventore voluptatum distinctio nulla enim, similique atque dolores veritatis saepe! Amet quaerat veniam et quibusdam voluptatum consectetur blanditiis perspiciatis nulla?\n                     Ducimus, possimus quos. Accusantium distinctio atque incidunt nihil maxime, temporibus, vitae quae rem nisi minima facere tempore, molestiae harum voluptate dolore doloremque. Ullam tempora a numquam dolorum? Ut, dolor doloribus.\n                 </p>\n@@ -13,9 +13,9 @@\n                     Start Exploring <FaLongArrowAltRight />\n                 </button>\n             </div>\n             <div className=\"hero-image\">\n-                <img src=\"/images/world.jpg\" alt=\"flags\" className=\"banner-image\" />\n+                <img src=\"/images/world.png\" alt=\"flags\" className=\"banner-image\" />\n             </div>\n         </div>\n     </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755596836611,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,21 +1,29 @@\n import { FaLongArrowAltRight } from \"react-icons/fa\";\n \n export const HeroSection = () => {\n-    return  <main className=\"hero-section main\"> \n-        <div className=\"container grid grid-two-cols\">\n-            <div className=\"hero-content\">\n-                <h1 className=\"heading-xl\">Explore the World, One Country at a Time.</h1>\n-                <p className=\"paragragh\">\n-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt praesentium inventore voluptatum distinctio nulla enim, similique atque dolores veritatis saepe! Amet quaerat veniam et quibusdam voluptatum consectetur blanditiis perspiciatis nulla?\n-                    Ducimus, possimus quos. Accusantium distinctio atque incidunt nihil maxime, temporibus, vitae quae rem nisi minima facere tempore, molestiae harum voluptate dolore doloremque. Ullam tempora a numquam dolorum? Ut, dolor doloribus.\n-                </p>\n-                <button className=\"btn btn-darken btn-inline bg-white-box\">\n-                    Start Exploring <FaLongArrowAltRight />\n-                </button>\n-            </div>\n-            <div className=\"hero-image\">\n-                <img src=\"/images/world.png\" alt=\"flags\" className=\"banner-image\" />\n-            </div>\n+  return (\n+    <main className=\"hero-section main\">\n+      <div className=\"container grid grid-two-cols\">\n\\ No newline at end of file\n+        <div className=\"hero-content\">\n+          <h1 className=\"heading-xl\">\n+            Explore the World, One Country at a Time.\n+          </h1>\n+          <p className=\"paragraph\">\n+            Discover the history, culture, and beauty of every nation. Sort,\n+            search, and filter through countries to find the details you need.\n+          </p>\n+          <button className=\"btn btn-darken btn-inline bg-white-box\">\n+            Start Exploring <FaLongArrowAltRight />\n+          </button>\n         </div>\n+        <div className=\"hero-image\">\n+          <img\n+            src=\"/images/world.png\"\n+            alt=\"world is beauty\"\n+            className=\"banner-image\"\n+          />\n+        </div>\n+      </div>\n     </main>\n-}\n+  );\n+};\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1755579270148,
+            "name": "Commit-0",
+            "content": "co"
+        }
+    ]
+}

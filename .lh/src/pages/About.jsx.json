@@ -1,0 +1,110 @@
+{
+    "sourceFile": "src/pages/About.jsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 23,
+            "patches": [
+                {
+                    "date": 1755538959922,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1755539122036,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n-export default Home = () => {\n-    return <h1>Welcome Home !</h1>\n+export  About = () => {\n+    return <h1>Welcome About !</h1>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539149031,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n-export  About = () => {\n+export const About = () => {\n     return <h1>Welcome About !</h1>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755577706188,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n export const About = () => {\n-    return <h1>Welcome About !</h1>\n+    return \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755577712247,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,5 @@\n export const About = () => {\n-    return \n+    return <section>\n+        \n+    </section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755577723322,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n export const About = () => {\n-    return <section>\n-        \n+    return <section className=\"section-about container\">\n+\n     </section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755577740472,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n export const About = () => {\n     return <section className=\"section-about container\">\n-\n+        <h2></h2>\n     </section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755577748101,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n export const About = () => {\n     return <section className=\"section-about container\">\n-        <h2></h2>\n+        <h2 className=\"container-title\"></h2>\n     </section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755577764543,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,7 @@\n export const About = () => {\n     return <section className=\"section-about container\">\n-        <h2 className=\"container-title\"></h2>\n+        <h2 className=\"container-title\">\n+            Here are Interesting Facts\n+        </h2>\n     </section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755577781913,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n export const About = () => {\n     return <section className=\"section-about container\">\n         <h2 className=\"container-title\">\n-            Here are Interesting Facts\n+            Here are Interesting <Facts><br/></Facts>\n         </h2>\n     </section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755577787091,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,7 @@\n+export const About = () => {\n+    return <section className=\"section-about container\">\n+        <h2 className=\"container-title\">\n+            Here are Interesting Facts\n+        </h2>\n+    </section>\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755577794573,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,14 +1,9 @@\n export const About = () => {\n     return <section className=\"section-about container\">\n         <h2 className=\"container-title\">\n             Here are Interesting Facts\n+            <br/>\n+            \n         </h2>\n     </section>\n-}\n-export const About = () => {\n-    return <section className=\"section-about container\">\n-        <h2 className=\"container-title\">\n-            Here are Interesting <Facts><br/></Facts>\n-        </h2>\n-    </section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755577802350,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,8 @@\n     return <section className=\"section-about container\">\n         <h2 className=\"container-title\">\n             Here are Interesting Facts\n             <br/>\n-            \n+            we're proud of\n         </h2>\n     </section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755577817679,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,6 +4,8 @@\n             Here are Interesting Facts\n             <br/>\n             we're proud of\n         </h2>\n+\n+        <div className=\"\"></div>\n     </section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755577824654,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,7 +5,7 @@\n             <br/>\n             we're proud of\n         </h2>\n \n-        <div className=\"\"></div>\n+        <div className=\"gradient-card\"></div>\n     </section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755577829988,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,7 +5,9 @@\n             <br/>\n             we're proud of\n         </h2>\n \n-        <div className=\"gradient-card\"></div>\n+        <div className=\"gradient-cards\">\n+            di\n+        </div>\n     </section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755577836367,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,8 +6,10 @@\n             we're proud of\n         </h2>\n \n         <div className=\"gradient-cards\">\n-            di\n+            <div className=\"card\">\n+                \n+            </div>\n         </div>\n     </section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755577850119,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,9 +7,11 @@\n         </h2>\n \n         <div className=\"gradient-cards\">\n             <div className=\"card\">\n-                \n+                <div className=\"container\">\n+                    \n+                </div>\n             </div>\n         </div>\n     </section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755577855692,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,17 @@\n+export const About = () => {\n+    return <section className=\"section-about container\">\n+        <h2 className=\"container-title\">\n+            Here are Interesting Facts\n+            <br/>\n+            we're proud of\n+        </h2>\n+\n+        <div className=\"gradient-cards\">\n+            <div className=\"card\">\n+                <div className=\"container bg-blue\">\n+\n+                </div>\n+            </div>\n+        </div>\n+    </section>\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755577863619,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,28 +7,11 @@\n         </h2>\n \n         <div className=\"gradient-cards\">\n             <div className=\"card\">\n-                <div className=\"container bg-blue\">\n+                <div className=\"container bg-blue-box\">\n \n                 </div>\n             </div>\n         </div>\n     </section>\n-}\n-export const About = () => {\n-    return <section className=\"section-about container\">\n-        <h2 className=\"container-title\">\n-            Here are Interesting Facts\n-            <br/>\n-            we're proud of\n-        </h2>\n-\n-        <div className=\"gradient-cards\">\n-            <div className=\"card\">\n-                <div className=\"container\">\n-                    \n-                </div>\n-            </div>\n-        </div>\n-    </section>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755577871496,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,8 +8,9 @@\n \n         <div className=\"gradient-cards\">\n             <div className=\"card\">\n                 <div className=\"container bg-blue-box\">\n+                    p.card\n \n                 </div>\n             </div>\n         </div>\n"
+                },
+                {
+                    "date": 1755577882603,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,9 +8,9 @@\n \n         <div className=\"gradient-cards\">\n             <div className=\"card\">\n                 <div className=\"container bg-blue-box\">\n-                    p.card\n+                    <p className=\"card-title\">India</p>\n \n                 </div>\n             </div>\n         </div>\n"
+                },
+                {
+                    "date": 1755577890350,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,9 +9,9 @@\n         <div className=\"gradient-cards\">\n             <div className=\"card\">\n                 <div className=\"container bg-blue-box\">\n                     <p className=\"card-title\">India</p>\n-                    \n+                    p>span\n \n                 </div>\n             </div>\n         </div>\n"
+                },
+                {
+                    "date": 1755577904049,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,19 @@\n+export const About = () => {\n+    return <section className=\"section-about container\">\n+        <h2 className=\"container-title\">\n+            Here are Interesting Facts\n+            <br/>\n+            we're proud of\n+        </h2>\n+\n+        <div className=\"gradient-cards\">\n+            <div className=\"card\">\n+                <div className=\"container bg-blue-box\">\n+                    <p className=\"card-title\">India</p>\n+                    p>span.card-description\n+\n+                </div>\n+            </div>\n+        </div>\n+    </section>\n+}\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1755538959922,
+            "name": "Commit-0",
+            "content": "export default Home = () => {\n    return <h1>Welcome Home !</h1>\n}"
+        }
+    ]
+}

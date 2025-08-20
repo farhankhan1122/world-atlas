@@ -1,0 +1,110 @@
+{
+    "sourceFile": "src/api/postApi.jsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 23,
+            "patches": [
+                {
+                    "date": 1755590406308,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1755590417660,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,2 +1,3 @@\n import axios from \"axios\";\n \n+axios.create()\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755590425465,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,5 @@\n import axios from \"axios\";\n \n-axios.create()\n\\ No newline at end of file\n+axios.create({\n+    baseURL: \n+})\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755590436646,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n import axios from \"axios\";\n \n axios.create({\n-    baseURL: \n+    baseURL: https://restcountries.com/v3.1\n })\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755590457052,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,7 @@\n import axios from \"axios\";\n \n axios.create({\n-    baseURL: https://restcountries.com/v3.1\n-})\n\\ No newline at end of file\n+    baseURL: \"https://restcountries.com/v3.1\"\n+})\n+\n+// HTTP GET METHOD\n"
+                },
+                {
+                    "date": 1755590474539,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,4 +4,5 @@\n     baseURL: \"https://restcountries.com/v3.1\"\n })\n \n // HTTP GET METHOD\n+export const getCountries\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755590481146,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,5 +4,5 @@\n     baseURL: \"https://restcountries.com/v3.1\"\n })\n \n // HTTP GET METHOD\n-export const getCountries\n\\ No newline at end of file\n+export const getCountriesData = () \n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755590495829,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,5 +4,7 @@\n     baseURL: \"https://restcountries.com/v3.1\"\n })\n \n // HTTP GET METHOD\n-export const getCountriesData = () \n\\ No newline at end of file\n+export const getCountriesData = () => {\n+    return AiFillPicture.\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755590500924,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,6 +5,6 @@\n })\n \n // HTTP GET METHOD\n export const getCountriesData = () => {\n-    return AiFillPicture.\n+    return api.get()\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755590519092,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,6 +5,8 @@\n })\n \n // HTTP GET METHOD\n export const getCountriesData = () => {\n-    return api.get()\n-}\n\\ No newline at end of file\n+    return api.get(\"/all?fields=name,population,region,capital,flags\")\n+}\n+\n+// HTTP GET METHOD fro the indvi. country name\n"
+                },
+                {
+                    "date": 1755590526777,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,4 +9,5 @@\n     return api.get(\"/all?fields=name,population,region,capital,flags\")\n }\n \n // HTTP GET METHOD fro the indvi. country name\n+export \n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755590537609,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,5 +9,5 @@\n     return api.get(\"/all?fields=name,population,region,capital,flags\")\n }\n \n // HTTP GET METHOD fro the indvi. country name\n-export \n\\ No newline at end of file\n+export const getCountry\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755590543826,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,5 +9,7 @@\n     return api.get(\"/all?fields=name,population,region,capital,flags\")\n }\n \n // HTTP GET METHOD fro the indvi. country name\n-export const getCountry\n\\ No newline at end of file\n+export const getCountryIndData = () => {\n+    \n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755590549380,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,6 +10,6 @@\n }\n \n // HTTP GET METHOD fro the indvi. country name\n export const getCountryIndData = () => {\n-    \n+    return api\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755590569177,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import axios from \"axios\";\n \n-axios.create({\n+const api = axios.create({\n     baseURL: \"https://restcountries.com/v3.1\"\n })\n \n // HTTP GET METHOD\n"
+                },
+                {
+                    "date": 1755590575668,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,6 +10,6 @@\n }\n \n // HTTP GET METHOD fro the indvi. country name\n export const getCountryIndData = () => {\n-    return api\n+    return api.get(\"\")\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755594678163,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,15 +1,17 @@\n import axios from \"axios\";\n \n const api = axios.create({\n-    baseURL: \"https://restcountries.com/v3.1\"\n-})\n+  baseURL: \"https://restcountries.com/v3.1\",\n+});\n \n // HTTP GET METHOD\n-export const getCountriesData = () => {\n-    return api.get(\"/all?fields=name,population,region,capital,flags\")\n-}\n+export const getCountryData = () => {\n+  return api.get(\"/all?fields=name,population,region,capital,flags\");\n+};\n\\ No newline at end of file\n \n // HTTP GET METHOD fro the indvi. country name\n-export const getCountryIndData = () => {\n-    return api.get(\"\")\n-}\n+export const getCountryIndData = (name) => {\n+  return api.get(\n+    `/name/${name}?fullText=true&fields=name,population,region,subregion,capital,tld,currencies,languages,borders,flags`\n+  );\n+};\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755596118794,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,17 +1,15 @@\n import axios from \"axios\";\n \n const api = axios.create({\n-  baseURL: \"https://restcountries.com/v3.1\",\n-});\n+    baseURL: \"https://restcountries.com/v3.1\"\n+})\n \n // HTTP GET METHOD\n-export const getCountryData = () => {\n-  return api.get(\"/all?fields=name,population,region,capital,flags\");\n-};\n+export const getCountriesData = () => {\n+    return api.get(\"/all?fields=name,population,region,capital,flags\")\n+}\n \n // HTTP GET METHOD fro the indvi. country name\n\\ No newline at end of file\n-export const getCountryIndData = (name) => {\n-  return api.get(\n-    `/name/${name}?fullText=true&fields=name,population,region,subregion,capital,tld,currencies,languages,borders,flags`\n-  );\n-};\n+export const getCountryIndData = () => {\n+    return api.get(\"\")\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755596124919,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,15 +1,17 @@\n import axios from \"axios\";\n \n const api = axios.create({\n-    baseURL: \"https://restcountries.com/v3.1\"\n-})\n+  baseURL: \"https://restcountries.com/v3.1\",\n+});\n \n // HTTP GET METHOD\n-export const getCountriesData = () => {\n-    return api.get(\"/all?fields=name,population,region,capital,flags\")\n-}\n+export const getCountryData = () => {\n+  return api.get(\"/all?fields=name,population,region,capital,flags\");\n+};\n\\ No newline at end of file\n \n // HTTP GET METHOD fro the indvi. country name\n-export const getCountryIndData = () => {\n-    return api.get(\"\")\n-}\n+export const getCountryIndData = (name) => {\n+  return api.get(\n+    `/name/${name}?fullText=true&fields=name,population,region,subregion,capital,tld,currencies,languages,borders,flags`\n+  );\n+};\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755596133562,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,17 +1,15 @@\n import axios from \"axios\";\n \n const api = axios.create({\n-  baseURL: \"https://restcountries.com/v3.1\",\n-});\n+    baseURL: \"https://restcountries.com/v3.1\"\n+})\n \n // HTTP GET METHOD\n-export const getCountryData = () => {\n-  return api.get(\"/all?fields=name,population,region,capital,flags\");\n-};\n+export const getCountriesData = () => {\n+    return api.get(\"/all?fields=name,population,region,capital,flags\")\n+}\n \n // HTTP GET METHOD fro the indvi. country name\n\\ No newline at end of file\n-export const getCountryIndData = (name) => {\n-  return api.get(\n-    `/name/${name}?fullText=true&fields=name,population,region,subregion,capital,tld,currencies,languages,borders,flags`\n-  );\n-};\n+export const getCountryIndData = () => {\n+    return api.get(\"\")\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755596140472,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -11,5 +11,25 @@\n \n // HTTP GET METHOD fro the indvi. country name\n export const getCountryIndData = () => {\n     return api.get(\"\")\n-}\n\\ No newline at end of file\n+}\n+\n+\n+\n+import axios from \"axios\";\n+\n+const api = axios.create({\n+  baseURL: \"https://restcountries.com/v3.1\",\n+});\n+\n+// HTTP GET METHOD\n+export const getCountryData = () => {\n+  return api.get(\"/all?fields=name,population,region,capital,flags\");\n+};\n+\n+// HTTP GET METHOD fro the indvi. country name\n+export const getCountryIndData = (name) => {\n+  return api.get(\n+    `/name/${name}?fullText=true&fields=name,population,region,subregion,capital,tld,currencies,languages,borders,flags`\n+  );\n+};\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755596191077,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -22,9 +22,9 @@\n   baseURL: \"https://restcountries.com/v3.1\",\n });\n \n // HTTP GET METHOD\n-export const getCountryData = () => {\n+export const getCountriesData = () => {\n   return api.get(\"/all?fields=name,population,region,capital,flags\");\n };\n \n // HTTP GET METHOD fro the indvi. country name\n"
+                },
+                {
+                    "date": 1755596196906,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,22 +1,7 @@\n-import axios from \"axios\";\n \n-const api = axios.create({\n-    baseURL: \"https://restcountries.com/v3.1\"\n-})\n \n-// HTTP GET METHOD\n-export const getCountriesData = () => {\n-    return api.get(\"/all?fields=name,population,region,capital,flags\")\n-}\n \n-// HTTP GET METHOD fro the indvi. country name\n-export const getCountryIndData = () => {\n-    return api.get(\"\")\n-}\n-\n-\n-\n import axios from \"axios\";\n \n const api = axios.create({\n   baseURL: \"https://restcountries.com/v3.1\",\n"
+                },
+                {
+                    "date": 1755596624646,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,9 +7,9 @@\n   baseURL: \"https://restcountries.com/v3.1\",\n });\n \n // HTTP GET METHOD\n-export const getCountriesData = () => {\n+export const getCountryData = () => {\n   return api.get(\"/all?fields=name,population,region,capital,flags\");\n };\n \n // HTTP GET METHOD fro the indvi. country name\n"
+                }
+            ],
+            "date": 1755590406308,
+            "name": "Commit-0",
+            "content": "import axios from \"axios\";\n\n"
+        }
+    ]
+}

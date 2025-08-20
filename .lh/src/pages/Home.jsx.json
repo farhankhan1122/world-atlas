@@ -1,0 +1,222 @@
+{
+    "sourceFile": "src/pages/Home.jsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 51,
+            "patches": [
+                {
+                    "date": 1755538855574,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1755538868905,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,3 @@\n-export \n\\ No newline at end of file\n+export default Home = () => {\n+    return <h1></h1>\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755538875427,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n export default Home = () => {\n-    return <h1></h1>\n+    return <h1>Welcome Home !</h1>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755539162581,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,3 @@\n+export const Home = () => {\n+    return <h1>Welcome Home !</h1>\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755574458852,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,3 @@\n export const Home = () => {\n-    return <h1>Welcome Home !</h1>\n-}\n-export default Home = () => {\n-    return <h1>Welcome Home !</h1>\n+    return \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755574464149,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,5 @@\n export const Home = () => {\n-    return \n+    return <div>\n+        \n+    </div>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755574730127,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n export const Home = () => {\n-    return <div>\n-        \n-    </div>\n+    return <main>\n+\n+    </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755574735949,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n export const Home = () => {\n-    return <main>\n+    return <main className=\"\"> \n \n     </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755574742327,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n export const Home = () => {\n-    return <main className=\"\"> \n+    return <main className=\"hero-section\"> \n \n     </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755574755163,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n export const Home = () => {\n-    return <main className=\"hero-section\"> \n-\n+    return <main className=\"hero-section main\"> \n+        <div className=\"container\"></div>\n     </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755574761742,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,7 @@\n export const Home = () => {\n     return <main className=\"hero-section main\"> \n-        <div className=\"container\"></div>\n+        <div className=\"container grid\">\n+\n+        </div>\n     </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755574767409,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n export const Home = () => {\n     return <main className=\"hero-section main\"> \n-        <div className=\"container grid\">\n+        <div className=\"container grid grid-two-cols\">\n \n         </div>\n     </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755574778787,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n export const Home = () => {\n     return <main className=\"hero-section main\"> \n         <div className=\"container grid grid-two-cols\">\n-\n+            \n         </div>\n     </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755574787539,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n export const Home = () => {\n     return <main className=\"hero-section main\"> \n         <div className=\"container grid grid-two-cols\">\n-            \n+            <div className=\"hero-content\"></div>\n         </div>\n     </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755574794590,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,8 @@\n export const Home = () => {\n     return <main className=\"hero-section main\"> \n         <div className=\"container grid grid-two-cols\">\n             <div className=\"hero-content\"></div>\n+            div.hero\n         </div>\n     </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755574799761,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,10 @@\n export const Home = () => {\n     return <main className=\"hero-section main\"> \n         <div className=\"container grid grid-two-cols\">\n             <div className=\"hero-content\"></div>\n-            div.hero\n+            <div className=\"hero-image\">\n+                <img src=\"\" alt=\"\" />\n+            </div>\n         </div>\n     </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755574806485,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,10 @@\n export const Home = () => {\n     return <main className=\"hero-section main\"> \n         <div className=\"container grid grid-two-cols\">\n-            <div className=\"hero-content\"></div>\n+            <div className=\"hero-content\">\n+                <h1></h1>\n+            </div>\n             <div className=\"hero-image\">\n                 <img src=\"\" alt=\"\" />\n             </div>\n         </div>\n"
+                },
+                {
+                    "date": 1755574813045,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n export const Home = () => {\n     return <main className=\"hero-section main\"> \n         <div className=\"container grid grid-two-cols\">\n             <div className=\"hero-content\">\n-                <h1></h1>\n+                <h1>Explore the </h1>\n             </div>\n             <div className=\"hero-image\">\n                 <img src=\"\" alt=\"\" />\n             </div>\n"
+                },
+                {
+                    "date": 1755574824022,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n export const Home = () => {\n     return <main className=\"hero-section main\"> \n         <div className=\"container grid grid-two-cols\">\n             <div className=\"hero-content\">\n-                <h1>Explore the </h1>\n+                <h1>Explore the World</h1>\n             </div>\n             <div className=\"hero-image\">\n                 <img src=\"\" alt=\"\" />\n             </div>\n"
+                },
+                {
+                    "date": 1755574833189,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n export const Home = () => {\n     return <main className=\"hero-section main\"> \n         <div className=\"container grid grid-two-cols\">\n             <div className=\"hero-content\">\n-                <h1>Explore the World</h1>\n+                <h1>Explore the World, One Country at a time</h1>\n             </div>\n             <div className=\"hero-image\">\n                 <img src=\"\" alt=\"\" />\n             </div>\n"
+                },
+                {
+                    "date": 1755574845595,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n export const Home = () => {\n     return <main className=\"hero-section main\"> \n         <div className=\"container grid grid-two-cols\">\n             <div className=\"hero-content\">\n-                <h1>Explore the World, One Country at a time</h1>\n+                <h1 className=\"heading-xl\">Explore the World, One Country at a time !</h1>\n             </div>\n             <div className=\"hero-image\">\n                 <img src=\"\" alt=\"\" />\n             </div>\n"
+                },
+                {
+                    "date": 1755574850668,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,9 @@\n     return <main className=\"hero-section main\"> \n         <div className=\"container grid grid-two-cols\">\n             <div className=\"hero-content\">\n                 <h1 className=\"heading-xl\">Explore the World, One Country at a time !</h1>\n+                <p></p>\n             </div>\n             <div className=\"hero-image\">\n                 <img src=\"\" alt=\"\" />\n             </div>\n"
+                },
+                {
+                    "date": 1755574856403,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,9 @@\n     return <main className=\"hero-section main\"> \n         <div className=\"container grid grid-two-cols\">\n             <div className=\"hero-content\">\n                 <h1 className=\"heading-xl\">Explore the World, One Country at a time !</h1>\n-                <p></p>\n+                <p className=\"paragragh\"></p>\n             </div>\n             <div className=\"hero-image\">\n                 <img src=\"\" alt=\"\" />\n             </div>\n"
+                },
+                {
+                    "date": 1755574862643,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,11 @@\n     return <main className=\"hero-section main\"> \n         <div className=\"container grid grid-two-cols\">\n             <div className=\"hero-content\">\n                 <h1 className=\"heading-xl\">Explore the World, One Country at a time !</h1>\n-                <p className=\"paragragh\"></p>\n+                <p className=\"paragragh\">\n+                    lorem\n+                </p>\n             </div>\n             <div className=\"hero-image\">\n                 <img src=\"\" alt=\"\" />\n             </div>\n"
+                },
+                {
+                    "date": 1755574868465,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n         <div className=\"container grid grid-two-cols\">\n             <div className=\"hero-content\">\n                 <h1 className=\"heading-xl\">Explore the World, One Country at a time !</h1>\n                 <p className=\"paragragh\">\n-                    lorem\n+                    lorem*20\n                 </p>\n             </div>\n             <div className=\"hero-image\">\n                 <img src=\"\" alt=\"\" />\n"
+                },
+                {
+                    "date": 1755574877067,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n         <div className=\"container grid grid-two-cols\">\n             <div className=\"hero-content\">\n                 <h1 className=\"heading-xl\">Explore the World, One Country at a time !</h1>\n                 <p className=\"paragragh\">\n-                    lorem*20\n+                    lorem*5\n                 </p>\n             </div>\n             <div className=\"hero-image\">\n                 <img src=\"\" alt=\"\" />\n"
+                },
+                {
+                    "date": 1755574895970,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,10 +3,12 @@\n         <div className=\"container grid grid-two-cols\">\n             <div className=\"hero-content\">\n                 <h1 className=\"heading-xl\">Explore the World, One Country at a time !</h1>\n                 <p className=\"paragragh\">\n-                    lorem*5\n+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt praesentium inventore voluptatum distinctio nulla enim, similique atque dolores veritatis saepe! Amet quaerat veniam et quibusdam voluptatum consectetur blanditiis perspiciatis nulla?\n+                    Ducimus, possimus quos. Accusantium distinctio atque incidunt nihil maxime, temporibus, vitae quae rem nisi minima facere tempore, molestiae harum voluptate dolore doloremque. Ullam tempora a numquam dolorum? Ut, dolor doloribus.\n                 </p>\n+                <button className=\"\"></button>\n             </div>\n             <div className=\"hero-image\">\n                 <img src=\"\" alt=\"\" />\n             </div>\n"
+                },
+                {
+                    "date": 1755574901498,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n                 <p className=\"paragragh\">\n                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt praesentium inventore voluptatum distinctio nulla enim, similique atque dolores veritatis saepe! Amet quaerat veniam et quibusdam voluptatum consectetur blanditiis perspiciatis nulla?\n                     Ducimus, possimus quos. Accusantium distinctio atque incidunt nihil maxime, temporibus, vitae quae rem nisi minima facere tempore, molestiae harum voluptate dolore doloremque. Ullam tempora a numquam dolorum? Ut, dolor doloribus.\n                 </p>\n-                <button className=\"\"></button>\n+                <button className=\"btn \"></button>\n             </div>\n             <div className=\"hero-image\">\n                 <img src=\"\" alt=\"\" />\n             </div>\n"
+                },
+                {
+                    "date": 1755574910057,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n                 <p className=\"paragragh\">\n                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt praesentium inventore voluptatum distinctio nulla enim, similique atque dolores veritatis saepe! Amet quaerat veniam et quibusdam voluptatum consectetur blanditiis perspiciatis nulla?\n                     Ducimus, possimus quos. Accusantium distinctio atque incidunt nihil maxime, temporibus, vitae quae rem nisi minima facere tempore, molestiae harum voluptate dolore doloremque. Ullam tempora a numquam dolorum? Ut, dolor doloribus.\n                 </p>\n-                <button className=\"btn \"></button>\n+                <button className=\"btn btn-darken btn-inline\"></button>\n             </div>\n             <div className=\"hero-image\">\n                 <img src=\"\" alt=\"\" />\n             </div>\n"
+                },
+                {
+                    "date": 1755574915197,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n                 <p className=\"paragragh\">\n                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt praesentium inventore voluptatum distinctio nulla enim, similique atque dolores veritatis saepe! Amet quaerat veniam et quibusdam voluptatum consectetur blanditiis perspiciatis nulla?\n                     Ducimus, possimus quos. Accusantium distinctio atque incidunt nihil maxime, temporibus, vitae quae rem nisi minima facere tempore, molestiae harum voluptate dolore doloremque. Ullam tempora a numquam dolorum? Ut, dolor doloribus.\n                 </p>\n-                <button className=\"btn btn-darken btn-inline\"></button>\n+                <button className=\"btn btn-darken btn-inline bg-whie\"></button>\n             </div>\n             <div className=\"hero-image\">\n                 <img src=\"\" alt=\"\" />\n             </div>\n"
+                },
+                {
+                    "date": 1755574925649,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,11 @@\n                 <p className=\"paragragh\">\n                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt praesentium inventore voluptatum distinctio nulla enim, similique atque dolores veritatis saepe! Amet quaerat veniam et quibusdam voluptatum consectetur blanditiis perspiciatis nulla?\n                     Ducimus, possimus quos. Accusantium distinctio atque incidunt nihil maxime, temporibus, vitae quae rem nisi minima facere tempore, molestiae harum voluptate dolore doloremque. Ullam tempora a numquam dolorum? Ut, dolor doloribus.\n                 </p>\n-                <button className=\"btn btn-darken btn-inline bg-whie\"></button>\n+                <button className=\"btn btn-darken btn-inline bg-white-box\">\n+                    \n+                </button>\n             </div>\n             <div className=\"hero-image\">\n                 <img src=\"\" alt=\"\" />\n             </div>\n"
+                },
+                {
+                    "date": 1755574933957,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,9 +7,9 @@\n                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt praesentium inventore voluptatum distinctio nulla enim, similique atque dolores veritatis saepe! Amet quaerat veniam et quibusdam voluptatum consectetur blanditiis perspiciatis nulla?\n                     Ducimus, possimus quos. Accusantium distinctio atque incidunt nihil maxime, temporibus, vitae quae rem nisi minima facere tempore, molestiae harum voluptate dolore doloremque. Ullam tempora a numquam dolorum? Ut, dolor doloribus.\n                 </p>\n                 <button className=\"btn btn-darken btn-inline bg-white-box\">\n-                    \n+                    Start Exploring\n                 </button>\n             </div>\n             <div className=\"hero-image\">\n                 <img src=\"\" alt=\"\" />\n"
+                },
+                {
+                    "date": 1755574941194,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,9 +7,9 @@\n                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt praesentium inventore voluptatum distinctio nulla enim, similique atque dolores veritatis saepe! Amet quaerat veniam et quibusdam voluptatum consectetur blanditiis perspiciatis nulla?\n                     Ducimus, possimus quos. Accusantium distinctio atque incidunt nihil maxime, temporibus, vitae quae rem nisi minima facere tempore, molestiae harum voluptate dolore doloremque. Ullam tempora a numquam dolorum? Ut, dolor doloribus.\n                 </p>\n                 <button className=\"btn btn-darken btn-inline bg-white-box\">\n-                    Start Exploring\n+                    Start Exploring \n                 </button>\n             </div>\n             <div className=\"hero-image\">\n                 <img src=\"\" alt=\"\" />\n"
+                },
+                {
+                    "date": 1755574973773,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,9 +7,9 @@\n                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt praesentium inventore voluptatum distinctio nulla enim, similique atque dolores veritatis saepe! Amet quaerat veniam et quibusdam voluptatum consectetur blanditiis perspiciatis nulla?\n                     Ducimus, possimus quos. Accusantium distinctio atque incidunt nihil maxime, temporibus, vitae quae rem nisi minima facere tempore, molestiae harum voluptate dolore doloremque. Ullam tempora a numquam dolorum? Ut, dolor doloribus.\n                 </p>\n                 <button className=\"btn btn-darken btn-inline bg-white-box\">\n-                    Start Exploring \n+                    Start Exploring <FaLongArrowAltRight />\n                 </button>\n             </div>\n             <div className=\"hero-image\">\n                 <img src=\"\" alt=\"\" />\n"
+                },
+                {
+                    "date": 1755574981949,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,6 @@\n+\n+\n export const Home = () => {\n     return <main className=\"hero-section main\"> \n         <div className=\"container grid grid-two-cols\">\n             <div className=\"hero-content\">\n"
+                },
+                {
+                    "date": 1755575243665,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,5 @@\n+import { FaLongArrowAltRight } from \"react-icons/fa\";\n \n \n export const Home = () => {\n     return <main className=\"hero-section main\"> \n@@ -13,9 +14,9 @@\n                     Start Exploring <FaLongArrowAltRight />\n                 </button>\n             </div>\n             <div className=\"hero-image\">\n-                <img src=\"\" alt=\"\" />\n+                <img src=\"/images/\" alt=\"\" />\n             </div>\n         </div>\n     </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755575249466,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,9 +14,9 @@\n                     Start Exploring <FaLongArrowAltRight />\n                 </button>\n             </div>\n             <div className=\"hero-image\">\n-                <img src=\"/images/\" alt=\"\" />\n+                <img src=\"/images/world\" alt=\"\" />\n             </div>\n         </div>\n     </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755575258858,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,9 +14,9 @@\n                     Start Exploring <FaLongArrowAltRight />\n                 </button>\n             </div>\n             <div className=\"hero-image\">\n-                <img src=\"/images/world\" alt=\"\" />\n+                <img src=\"/images/world-travel.jpg\" alt=\"flags\" />\n             </div>\n         </div>\n     </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755575286791,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,9 +14,9 @@\n                     Start Exploring <FaLongArrowAltRight />\n                 </button>\n             </div>\n             <div className=\"hero-image\">\n-                <img src=\"/images/world-travel.jpg\" alt=\"flags\" />\n+                <img src=\"images/world-travel.jpg\" alt=\"flags\" />\n             </div>\n         </div>\n     </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755575308290,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,9 +14,9 @@\n                     Start Exploring <FaLongArrowAltRight />\n                 </button>\n             </div>\n             <div className=\"hero-image\">\n-                <img src=\"images/world-travel.jpg\" alt=\"flags\" />\n+                <img src=\"/images/\" alt=\"flags\" />\n             </div>\n         </div>\n     </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755575315206,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,9 +14,9 @@\n                     Start Exploring <FaLongArrowAltRight />\n                 </button>\n             </div>\n             <div className=\"hero-image\">\n-                <img src=\"/images/\" alt=\"flags\" />\n+                <img src=\"\" alt=\"flags\" />\n             </div>\n         </div>\n     </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755575355126,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,9 +14,9 @@\n                     Start Exploring <FaLongArrowAltRight />\n                 </button>\n             </div>\n             <div className=\"hero-image\">\n-                <img src=\"\" alt=\"flags\" />\n+                <img src=\"/images\" alt=\"flags\" />\n             </div>\n         </div>\n     </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755575481142,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,9 +14,9 @@\n                     Start Exploring <FaLongArrowAltRight />\n                 </button>\n             </div>\n             <div className=\"hero-image\">\n-                <img src=\"/images\" alt=\"flags\" />\n+                <img src=\"/images/world-travel.jpg\" alt=\"flags\" className=\"banner-image\" />\n             </div>\n         </div>\n     </main>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579302537,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,23 @@\n+import { FaLongArrowAltRight } from \"react-icons/fa\";\n+\n+\n+export const Home = () => {\n+    return \n+    <main className=\"hero-section main\"> \n+        <div className=\"container grid grid-two-cols\">\n+            <div className=\"hero-content\">\n+                <h1 className=\"heading-xl\">Explore the World, One Country at a time !</h1>\n+                <p className=\"paragragh\">\n+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt praesentium inventore voluptatum distinctio nulla enim, similique atque dolores veritatis saepe! Amet quaerat veniam et quibusdam voluptatum consectetur blanditiis perspiciatis nulla?\n+                    Ducimus, possimus quos. Accusantium distinctio atque incidunt nihil maxime, temporibus, vitae quae rem nisi minima facere tempore, molestiae harum voluptate dolore doloremque. Ullam tempora a numquam dolorum? Ut, dolor doloribus.\n+                </p>\n+                <button className=\"btn btn-darken btn-inline bg-white-box\">\n+                    Start Exploring <FaLongArrowAltRight />\n+                </button>\n+            </div>\n+            <div className=\"hero-image\">\n+                <img src=\"/images/world-travel.jpg\" alt=\"flags\" className=\"banner-image\" />\n+            </div>\n+        </div>\n+    </main>\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579331059,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,45 +1,8 @@\n import { FaLongArrowAltRight } from \"react-icons/fa\";\n+import { HeroSection } from \"../components/UI/HeroSection\";\n \n \n export const Home = () => {\n-    return \n-    <main className=\"hero-section main\"> \n-        <div className=\"container grid grid-two-cols\">\n-            <div className=\"hero-content\">\n-                <h1 className=\"heading-xl\">Explore the World, One Country at a time !</h1>\n-                <p className=\"paragragh\">\n-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt praesentium inventore voluptatum distinctio nulla enim, similique atque dolores veritatis saepe! Amet quaerat veniam et quibusdam voluptatum consectetur blanditiis perspiciatis nulla?\n-                    Ducimus, possimus quos. Accusantium distinctio atque incidunt nihil maxime, temporibus, vitae quae rem nisi minima facere tempore, molestiae harum voluptate dolore doloremque. Ullam tempora a numquam dolorum? Ut, dolor doloribus.\n-                </p>\n-                <button className=\"btn btn-darken btn-inline bg-white-box\">\n-                    Start Exploring <FaLongArrowAltRight />\n-                </button>\n-            </div>\n-            <div className=\"hero-image\">\n-                <img src=\"/images/world-travel.jpg\" alt=\"flags\" className=\"banner-image\" />\n-            </div>\n-        </div>\n-    </main>\n-}\n-import { FaLongArrowAltRight } from \"react-icons/fa\";\n-\n-\n-export const Home = () => {\n-    return <main className=\"hero-section main\"> \n-        <div className=\"container grid grid-two-cols\">\n-            <div className=\"hero-content\">\n-                <h1 className=\"heading-xl\">Explore the World, One Country at a time !</h1>\n-                <p className=\"paragragh\">\n-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt praesentium inventore voluptatum distinctio nulla enim, similique atque dolores veritatis saepe! Amet quaerat veniam et quibusdam voluptatum consectetur blanditiis perspiciatis nulla?\n-                    Ducimus, possimus quos. Accusantium distinctio atque incidunt nihil maxime, temporibus, vitae quae rem nisi minima facere tempore, molestiae harum voluptate dolore doloremque. Ullam tempora a numquam dolorum? Ut, dolor doloribus.\n-                </p>\n-                <button className=\"btn btn-darken btn-inline bg-white-box\">\n-                    Start Exploring <FaLongArrowAltRight />\n-                </button>\n-            </div>\n-            <div className=\"hero-image\">\n-                <img src=\"/images/world-travel.jpg\" alt=\"flags\" className=\"banner-image\" />\n-            </div>\n-        </div>\n-    </main>\n+    return <HeroSection />\n+   \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579368756,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import { FaLongArrowAltRight } from \"react-icons/fa\";\n+\n import { HeroSection } from \"../components/UI/HeroSection\";\n \n \n export const Home = () => {\n"
+                },
+                {
+                    "date": 1755579402466,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,9 @@\n+\n+import { HeroSection } from \"../components/UI/HeroSection\";\n+\n+\n+export const Home = () => {\n+    return \n+    <HeroSection />\n+   \n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579646218,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,15 +3,7 @@\n \n \n export const Home = () => {\n     return \n-    <HeroSection />\n+    // <HeroSection />\n    \n-}\n-\n-import { HeroSection } from \"../components/UI/HeroSection\";\n-\n-\n-export const Home = () => {\n-    return <HeroSection />\n-   \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579651401,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,11 @@\n+\n+import { HeroSection } from \"../components/UI/HeroSection\";\n+\n+\n+export const Home = () => {\n+    return (\n+        \n+    )\n+    // <HeroSection />\n+   \n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579658925,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,18 +3,10 @@\n \n \n export const Home = () => {\n     return (\n-        \n+        <HeroSection />\n+        <ABo\n+\n     )\n-    // <HeroSection />\n    \n-}\n-\n-import { HeroSection } from \"../components/UI/HeroSection\";\n-\n-\n-export const Home = () => {\n-    return \n-    // <HeroSection />\n-   \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755579669996,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,12 +1,13 @@\n \n import { HeroSection } from \"../components/UI/HeroSection\";\n+import { About } from \"./About\";\n \n \n export const Home = () => {\n     return (\n-        <HeroSection />\n-        <ABo\n+        <>\n+        </>\n \n     )\n    \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755596922262,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,13 +1,11 @@\n-\n import { HeroSection } from \"../components/UI/HeroSection\";\n import { About } from \"./About\";\n \n-\n export const Home = () => {\n-    return (\n-        <>\n-        </>\n-\n-    )\n-   \n-}\n\\ No newline at end of file\n+  return (\n+    <>\n+      <HeroSection />\n+      <About />\n+    </>\n+  );\n+};\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1755538855574,
+            "name": "Commit-0",
+            "content": "export "
+        }
+    ]
+}

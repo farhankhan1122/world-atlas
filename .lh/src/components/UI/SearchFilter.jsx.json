@@ -1,0 +1,18 @@
+{
+    "sourceFile": "src/components/UI/SearchFilter.jsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1755596278386,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1755596278386,
+            "name": "Commit-0",
+            "content": "export const SearchFilter = ({\n  search,\n  setSearch,\n  filter,\n  setFilter,\n  countries,\n  setCountries,\n}) => {\n  const handleInputChange = (event) => {\n    event.preventDefault();\n    setSearch(event.target.value);\n  };\n\n  const handleSelectChange = (event) => {\n    event.preventDefault();\n    setFilter(event.target.value);\n  };\n\n  const sortCountries = (value) => {\n    const sortCountry = [...countries].sort((a, b) => {\n      return value === \"asc\"\n        ? a.name.common.localeCompare(b.name.common)\n        : b.name.common.localeCompare(a.name.common);\n    });\n    setCountries(sortCountry);\n  };\n\n  return (\n    <section className=\"section-searchFilter container\">\n      <div>\n        <input\n          type=\"text\"\n          placeholder=\"search\"\n          value={search}\n          onChange={handleInputChange}\n        />\n      </div>\n\n      <div>\n        <button onClick={() => sortCountries(\"asc\")}>Asc</button>\n      </div>\n\n      <div>\n        <button onClick={() => sortCountries(\"des\")}>Desc</button>\n      </div>\n\n      <div>\n        <select\n          className=\"select-section\"\n          value={filter}\n          onChange={handleSelectChange}\n        >\n          <option value=\"all\">All</option>\n          <option value=\"Africa\">Africa</option>\n          <option value=\"Americas\">Americas</option>\n          <option value=\"Asia\">Asia</option>\n          <option value=\"Europe\">Europe</option>\n          <option value=\"Oceania\">Oceania</option>\n        </select>\n      </div>\n    </section>\n  );\n};"
+        }
+    ]
+}

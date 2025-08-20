@@ -1,0 +1,126 @@
+{
+    "sourceFile": "src/components/Layout/CountryCard.jsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 27,
+            "patches": [
+                {
+                    "date": 1755592501579,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1755592506728,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,1 @@\n-export \n\\ No newline at end of file\n+export CountryCard \n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592512605,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,3 @@\n-export CountryCard \n\\ No newline at end of file\n+export CountryCard = () => {\n+    \n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592518231,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n-export CountryCard = () => {\n+export const CountryCard = () => {\n     \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592532918,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n-export const CountryCard = () => {\n-    \n+export const CountryCard = ({cou}) => {\n+    return \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592576129,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,5 @@\n-export const CountryCard = ({cou}) => {\n-    return \n+export const CountryCard = ({country}) => {\n+    return <li>\n+        \n+    </li>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592581871,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n export const CountryCard = ({country}) => {\n     return <li>\n-        \n+\n     </li>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592622382,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n export const CountryCard = ({country}) => {\n     return <li>\n-\n+        {country}\n     </li>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592686921,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n export const CountryCard = ({country}) => {\n     return <li>\n-        {country}\n+        {country.name.}\n     </li>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592873054,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n export const CountryCard = ({country}) => {\n     return <li>\n-        {country.name.}\n-    </li>\n+        {country.name.common}\n+    </li>;\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755592882589,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n export const CountryCard = ({country}) => {\n     return <li>\n         {country.name.common}\n     </li>;\n-}\n\\ No newline at end of file\n+};\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755593198321,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n export const CountryCard = ({country}) => {\n-    return <li>\n+    return <li cas>\n         {country.name.common}\n     </li>;\n };\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755593205499,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n export const CountryCard = ({country}) => {\n-    return <li cas>\n+    return <li className=\"country-card card\">\n         {country.name.common}\n     </li>;\n };\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755593217638,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,6 @@\n export const CountryCard = ({country}) => {\n     return <li className=\"country-card card\">\n+        <div className=\"\"></div>\n         {country.name.common}\n     </li>;\n };\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755593226636,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n export const CountryCard = ({country}) => {\n     return <li className=\"country-card card\">\n-        <div className=\"\"></div>\n+        <div className=\"container-card \"></div>\n         {country.name.common}\n     </li>;\n };\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755593232119,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n export const CountryCard = ({country}) => {\n     return <li className=\"country-card card\">\n-        <div className=\"container-card \"></div>\n+        <div className=\"container-card bg-white-box\"></div>\n         {country.name.common}\n     </li>;\n };\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755593255562,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,6 @@\n export const CountryCard = ({country}) => {\n+    \n     return <li className=\"country-card card\">\n         <div className=\"container-card bg-white-box\"></div>\n         {country.name.common}\n     </li>;\n"
+                },
+                {
+                    "date": 1755593263635,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n export const CountryCard = ({country}) => {\n-    \n+    const {flags, }\n     return <li className=\"country-card card\">\n         <div className=\"container-card bg-white-box\"></div>\n         {country.name.common}\n     </li>;\n"
+                },
+                {
+                    "date": 1755593273749,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n export const CountryCard = ({country}) => {\n-    const {flags, }\n+    const {flags, name, population, region, }\n     return <li className=\"country-card card\">\n         <div className=\"container-card bg-white-box\"></div>\n         {country.name.common}\n     </li>;\n"
+                },
+                {
+                    "date": 1755593279703,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n export const CountryCard = ({country}) => {\n-    const {flags, name, population, region, }\n+    const {flags, name, population, region, capital} \n     return <li className=\"country-card card\">\n         <div className=\"container-card bg-white-box\"></div>\n         {country.name.common}\n     </li>;\n"
+                },
+                {
+                    "date": 1755593295754,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,9 @@\n export const CountryCard = ({country}) => {\n-    const {flags, name, population, region, capital} \n+    const {flags, name, population, region, capital} = country\n     return <li className=\"country-card card\">\n-        <div className=\"container-card bg-white-box\"></div>\n+        <div className=\"container-card bg-white-box\">\n+            <img src=\"\" alt=\"\" />\n+        </div>\n         {country.name.common}\n     </li>;\n };\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755593301306,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n export const CountryCard = ({country}) => {\n     const {flags, name, population, region, capital} = country\n     return <li className=\"country-card card\">\n         <div className=\"container-card bg-white-box\">\n-            <img src=\"\" alt=\"\" />\n+            <img src={flags.svg} alt=\"\" />\n         </div>\n         {country.name.common}\n     </li>;\n };\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755593308727,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n export const CountryCard = ({country}) => {\n     const {flags, name, population, region, capital} = country\n     return <li className=\"country-card card\">\n         <div className=\"container-card bg-white-box\">\n-            <img src={flags.svg} alt=\"\" />\n+            <img src={flags.svg} alt={flags.alt} />\n         </div>\n         {country.name.common}\n     </li>;\n };\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755593373312,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,7 +3,8 @@\n     return <li className=\"country-card card\">\n         <div className=\"container-card bg-white-box\">\n             <img src={flags.svg} alt={flags.alt} />\n         </div>\n+        <div className=\"country-info\"></div>\n         {country.name.common}\n     </li>;\n };\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755593381665,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,8 +3,10 @@\n     return <li className=\"country-card card\">\n         <div className=\"container-card bg-white-box\">\n             <img src={flags.svg} alt={flags.alt} />\n         </div>\n-        <div className=\"country-info\"></div>\n+        <div className=\"country-info \">\n+            <p></p>\n+        </div>\n         {country.name.common}\n     </li>;\n };\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755593388638,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,9 +4,11 @@\n         <div className=\"container-card bg-white-box\">\n             <img src={flags.svg} alt={flags.alt} />\n         </div>\n         <div className=\"country-info \">\n-            <p></p>\n+            <p className=\"card-title\">\n+                \n+            </p>\n         </div>\n         {country.name.common}\n     </li>;\n };\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755593399633,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,9 +5,9 @@\n             <img src={flags.svg} alt={flags.alt} />\n         </div>\n         <div className=\"country-info \">\n             <p className=\"card-title\">\n-                \n+                {name.common}\n             </p>\n         </div>\n         {country.name.common}\n     </li>;\n"
+                },
+                {
+                    "date": 1755594132713,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,14 +1,35 @@\n-export const CountryCard = ({country}) => {\n-    const {flags, name, population, region, capital} = country\n-    return <li className=\"country-card card\">\n-        <div className=\"container-card bg-white-box\">\n-            <img src={flags.svg} alt={flags.alt} />\n+import { NavLink } from \"react-router-dom\";\n+\n+export const CountryCard = ({ country }) => {\n+  const { flags, name, population, region, capital } = country;\n+  return (\n+    <li className=\"country-card  card \">\n+      <div className=\"container-card bg-white-box\">\n+        <img src={flags.svg} alt={flags.alt} />\n+\n+        <div className=\"countryInfo\">\n+          <p className=\"card-title\">\n+            {name.common.length > 10\n+              ? name.common.slice(0, 10) + \"...\"\n+              : name.common}\n+          </p>\n+          <p>\n+            <span className=\"card-description\">Population:</span>\n+            {population.toLocaleString()}\n+          </p>\n+          <p>\n+            <span className=\"card-description\">Region:</span> {region}\n+          </p>\n+          <p>\n+            <span className=\"card-description\">Capital:</span>\n+            {capital[0]}\n+          </p>\n+\n+          <NavLink to={`/country/${name.common}`}>\n+            <button>Read More</button>\n+          </NavLink>\n         </div>\n-        <div className=\"country-info \">\n-            <p className=\"card-title\">\n-                {name.common}\n-            </p>\n-        </div>\n-        {country.name.common}\n-    </li>;\n+      </div>\n+    </li>\n+  );\n };\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1755592501579,
+            "name": "Commit-0",
+            "content": "export "
+        }
+    ]
+}

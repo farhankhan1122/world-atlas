@@ -1,0 +1,122 @@
+{
+    "sourceFile": "src/pages/ErrorPage.jsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 26,
+            "patches": [
+                {
+                    "date": 1755542679688,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1755542686855,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,4 @@\n export const ErrorPage = () => {\n-    return\n+    return <>\n+    </>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542692563,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,6 @@\n export const ErrorPage = () => {\n-    return <>\n+    return \n+    <>\n+    \n     </>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542700342,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n export const ErrorPage = () => {\n     return \n     <>\n-    \n+    <h1></h1>\n     </>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542706422,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n export const ErrorPage = () => {\n     return \n     <>\n-    <h1></h1>\n+    <h4></h1>\n     </>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542718126,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n export const ErrorPage = () => {\n     return \n-    <>\n-    <h4></h1>\n-    </>\n+    <div>\n+        \n+    </div>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542723389,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n export const ErrorPage = () => {\n     return \n     <div>\n-        \n+        <h4>Some</h4>\n     </div>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542729433,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n export const ErrorPage = () => {\n     return \n     <div>\n-        <h4>Some</h4>\n+        <h4>Something got wrong</h4>\n     </div>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542737899,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,7 @@\n export const ErrorPage = () => {\n     return \n     <div>\n-        <h4>Something got wrong</h4>\n+        <h4>Something got wrong !</h4>\n+        \n     </div>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542749708,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,11 @@\n+import { useRouteError } from \"react-router-dom\"\n+\n export const ErrorPage = () => {\n+\n+    useRouteError\n     return \n     <div>\n         <h4>Something got wrong !</h4>\n-        \n+        {a}\n     </div>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542760876,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n import { useRouteError } from \"react-router-dom\"\n \n export const ErrorPage = () => {\n \n-    useRouteError\n+    const error = useRouteError()\n     return \n     <div>\n         <h4>Something got wrong !</h4>\n         {a}\n"
+                },
+                {
+                    "date": 1755542767540,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,7 +5,7 @@\n     const error = useRouteError()\n     return \n     <div>\n         <h4>Something got wrong !</h4>\n-        {a}\n+        {error && }\n     </div>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542772861,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,7 +5,7 @@\n     const error = useRouteError()\n     return \n     <div>\n         <h4>Something got wrong !</h4>\n-        {error && }\n+        {error && <p></p>}\n     </div>\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542778575,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,11 @@\n+import { useRouteError } from \"react-router-dom\"\n+\n+export const ErrorPage = () => {\n+\n+    const error = useRouteError()\n+    return \n+    <div>\n+        <h4>Something got wrong !</h4>\n+        {error && <p>{err}</p>}\n+    </div>\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542791166,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,20 +3,6 @@\n export const ErrorPage = () => {\n \n     const error = useRouteError()\n     return \n-    <div>\n-        <h4>Something got wrong !</h4>\n-        {error && <p>{err}</p>}\n-    </div>\n-}\n-import { useRouteError } from \"react-router-dom\"\n-\n-export const ErrorPage = () => {\n-\n-    const error = useRouteError()\n-    return \n-    <div>\n-        <h4>Something got wrong !</h4>\n-        {error && <p></p>}\n-    </div>\n+    \n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542797239,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,7 +2,12 @@\n \n export const ErrorPage = () => {\n \n     const error = useRouteError()\n-    return \n-    \n+    return\n+    (\n+        <div>\n+            <h4>Something got wrong !</h4>\n+            {error && <p>{error.data}</p>}\n+        </div>\n+    )\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542852144,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,10 +2,9 @@\n \n export const ErrorPage = () => {\n \n     const error = useRouteError()\n-    return\n-    (\n+    return (\n         <div>\n             <h4>Something got wrong !</h4>\n             {error && <p>{error.data}</p>}\n         </div>\n"
+                },
+                {
+                    "date": 1755542858036,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,9 +4,9 @@\n \n     const error = useRouteError()\n     return (\n         <div>\n-            <h4>Something got wrong !</h4>\n+            <h4>ops! Something got wrong !</h4>\n             {error && <p>{error.data}</p>}\n         </div>\n     )\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542866051,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,9 +4,9 @@\n \n     const error = useRouteError()\n     return (\n         <div>\n-            <h4>ops! Something got wrong !</h4>\n+            <h4>ops! Something gone wrong</h4>\n             {error && <p>{error.data}</p>}\n         </div>\n     )\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542908089,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,9 @@\n \n export const ErrorPage = () => {\n \n     const error = useRouteError()\n+    log\n     return (\n         <div>\n             <h4>ops! Something gone wrong</h4>\n             {error && <p>{error.data}</p>}\n"
+                },
+                {
+                    "date": 1755542922722,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,12 +2,14 @@\n \n export const ErrorPage = () => {\n \n     const error = useRouteError()\n-    log\n+    console.log(error);\n+    \n     return (\n         <div>\n             <h4>ops! Something gone wrong</h4>\n             {error && <p>{error.data}</p>}\n+            <Na\n         </div>\n     )\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542934606,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import { useRouteError } from \"react-router-dom\"\n+import { NavLink, useRouteError } from \"react-router-dom\"\n \n export const ErrorPage = () => {\n \n     const error = useRouteError()\n@@ -8,8 +8,8 @@\n     return (\n         <div>\n             <h4>ops! Something gone wrong</h4>\n             {error && <p>{error.data}</p>}\n-            <Na\n+            <NavLink to=\"/\"}></NavLink>\n         </div>\n     )\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542942573,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,8 +8,8 @@\n     return (\n         <div>\n             <h4>ops! Something gone wrong</h4>\n             {error && <p>{error.data}</p>}\n-            <NavLink to=\"/\"}></NavLink>\n+            <NavLink to=\"}></NavLink>\n         </div>\n     )\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542950453,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,8 +8,8 @@\n     return (\n         <div>\n             <h4>ops! Something gone wrong</h4>\n             {error && <p>{error.data}</p>}\n-            <NavLink to=\"}></NavLink>\n+            <NavLink to=\"/\"><button></button></NavLink>\n         </div>\n     )\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542955972,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,8 +8,8 @@\n     return (\n         <div>\n             <h4>ops! Something gone wrong</h4>\n             {error && <p>{error.data}</p>}\n-            <NavLink to=\"/\"><button></button></NavLink>\n+            <NavLink to=\"/\"><button>Go Home</button></NavLink>\n         </div>\n     )\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1755542973500,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n     console.log(error);\n     \n     return (\n         <div>\n-            <h4>ops! Something gone wrong</h4>\n+            <h1>ops! Something gone wrong</h4>\n             {error && <p>{error.data}</p>}\n             <NavLink to=\"/\"><button>Go Home</button></NavLink>\n         </div>\n     )\n"
+                },
+                {
+                    "date": 1755596912708,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,15 +1,16 @@\n-import { NavLink, useRouteError } from \"react-router-dom\"\n+import { NavLink, useRouteError } from \"react-router-dom\";\n \n export const ErrorPage = () => {\n+  const error = useRouteError();\n+  console.log(error);\n \n-    const error = useRouteError()\n-    console.log(error);\n-    \n-    return (\n-        <div>\n-            <h1>ops! Something gone wrong</h4>\n-            {error && <p>{error.data}</p>}\n-            <NavLink to=\"/\"><button>Go Home</button></NavLink>\n\\ No newline at end of file\n-        </div>\n-    )\n-}\n+  return (\n+    <div>\n+      <h1>Oops! An error occurred.</h1>\n+      {error && <p>{error.data}</p>}\n+      <NavLink to=\"/\">\n+        <button> Go Home </button>\n+      </NavLink>\n+    </div>\n+  );\n+};\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1755542679688,
+            "name": "Commit-0",
+            "content": "export const ErrorPage = () => {\n    return\n}"
+        }
+    ]
+}
